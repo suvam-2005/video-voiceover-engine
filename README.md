@@ -42,8 +42,9 @@ your computer.
    - `WEBHOOK_SECRET` and `FILE_URL_SECRET`: two different long random strings.
 
    To make a random value: `python -c "import secrets; print(secrets.token_hex(24))"`.
-3. Copy the music library MP3s into `music_library/` (see "Music library" below). Until you do, reel
-   videos are made without music (keeping the video's own sound under the voice), with a warning.
+3. Download the music library: `bash tools/get_music.sh` (see "Music library" below for Windows).
+   Until you do, reel videos are made without music (keeping the video's own sound under the voice),
+   with a warning.
 4. Start it: `docker compose up -d --build`. The database tables are created on the first start.
 
 ### Everyday commands
@@ -99,8 +100,29 @@ service per video.
 - **In git:** `music_library/library.json` (every track's mood, tempo, length, source and prompt) and
   `music_library/README.md`.
 - **Not in git:** the MP3 files themselves (`music_library/*.mp3`, and the `_raw/` build folder), because
-  of their size. Copy the MP3s into `music_library/` separately (same file names as in `library.json`),
-  or build your own library with the script.
+  of their size. They are attached to the GitHub Release
+  [`music-library-v1`](https://github.com/suvam-2005/video-voiceover-engine/releases/tag/music-library-v1)
+  as `music_library_v1.zip` (57 MP3s + `library.json`, about 400 MB). You can also build your own library
+  with the script.
+- **Download them** into `music_library/` with:
+
+  ```bash
+  bash tools/get_music.sh
+  ```
+
+  It downloads the zip, checks its SHA-256 and unzips it (with `unzip`, or Python if `unzip` isn't
+  installed). Files with the same names are replaced. No restart is needed.
+
+  **Windows:** run the same command in Git Bash, or in PowerShell from the repo folder:
+
+  ```powershell
+  $ProgressPreference = 'SilentlyContinue'   # makes the download much faster
+  $zip = "$env:TEMP\music_library_v1.zip"
+  Invoke-WebRequest https://github.com/suvam-2005/video-voiceover-engine/releases/download/music-library-v1/music_library_v1.zip -OutFile $zip
+  (Get-FileHash $zip -Algorithm SHA256).Hash   # should be 97A9AB3134473D08931CEAB9F5BD2E72D0EA36D084EBD6F4DD28F7680C4EAA8E
+  Expand-Archive $zip -DestinationPath music_library -Force
+  Remove-Item $zip
+  ```
 - **If a track's MP3 is missing**, the job doesn't fail: the voiceover is made **without music**.
   If the video has its own sound, that sound is **kept and ducked under the voice** (as for a video
   without music: quiet while the voice speaks, louder in the pauses). The warning "Music track … is
@@ -420,9 +442,9 @@ Redis; they take about 3 minutes. They don't need the music MP3s.
 | `backend/app/` | The API, the worker and the pipeline (`pipeline/`), the `/v1` API (`v1/`), prompts (`prompts/`) |
 | `backend/tests/` | The tests |
 | `frontend/` | The web console |
-| `tools/` | AI tool definitions, the test client, the music library builder |
+| `tools/` | AI tool definitions, the test client, the music library builder, `get_music.sh` (downloads the music) |
 | `examples/` | Ready API requests |
-| `music_library/` | `library.json` (in git) and the MP3s (not in git) |
+| `music_library/` | `library.json` (in git) and the MP3s (not in git; from the `music-library-v1` release) |
 | `SKILL.md`, `REEL_STYLE.md` | The script rules (what is true and relevant; how the story is told) |
 | `video_generation.md` | The schema for a project's facts file |
 | `BUILD_SPEC.md`, `API.md` | The build spec and the full API reference |

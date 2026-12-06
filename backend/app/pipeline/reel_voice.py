@@ -343,7 +343,7 @@ async def voice_reel(redis, jid: uuid.UUID, *, job: Job, project: Project, sv: S
             # The MP3s aren't in git: a missing file means voice only, never a failed job.
             music_warning = missing_music_warning(music["track_id"], keeps_original_when_music_missing(job))
             await emit(redis, jid, labels["track"], STARTED, f"Mixing voice and music{label} — ⚠ {music_warning}",
-                       detail="Copy the music library MP3s into music_library/ (see the README).", percent=10)
+                       detail="Download the music with tools/get_music.sh (see the README).", percent=10)
             music = None
     if music:
         bed_wav, bed_mp3 = out_dir / "music.wav", out_dir / "music.mp3"

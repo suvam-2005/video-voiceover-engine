@@ -23,7 +23,7 @@ from app.models import Job, Project, ScriptVersion, VoiceRate, Voicing
 from app.music.library import MOODS, load_library
 from app.music.mixdown import build_bed, mix_voice_and_music
 from app.pipeline import audio, quality, reel, timing
-from app.pipeline.audio import PAD_S, AudioError
+from app.pipeline.audio import PAD_S
 from app.pipeline.claims import allowed_groups
 from app.pipeline.events import DONE, STARTED, emit
 from app.pipeline.reel_generate import brief_for, claim_ctx_for, estimate_timings, rate_key, segments_view
@@ -222,6 +222,18 @@ def line_results(lines: list[dict], parts, starts: list[float], lengths: list[fl
     return out
 
 
+MISSING_MUSIC = "is missing from the library; made without music"
+
+
+def missing_music_warning(track_id: str) -> str:
+    return f"Music track {track_id} {MISSING_MUSIC}."
+
+
+def music_warnings(voicing) -> list[str]:
+    """The missing-music warning kept in a voicing's note, for the job's warnings."""
+    return [part for part in (getattr(voicing, "note", None) or "").split(" · ") if MISSING_MUSIC in part]
+
+
 async def voice_reel(redis, jid: uuid.UUID, *, job: Job, project: Project, sv: ScriptVersion, voice: str, form: str,
                      labels: dict, ledger, chat_fn=None) -> Voicing:
     """Voice one form of a reel script. `ledger` is voice.Ledger (cost logging). Raises on failure;
@@ -314,11 +326,17 @@ async def voice_reel(redis, jid: uuid.UUID, *, job: Job, project: Project, sv: S
     await audio.assemble(finished, total, voice_wav, voice_mp3)
 
     music = dict(script.get("music") or {}) or None
+    music_warning = None
     if music:
         lib = load_library()
         track = next((x for x in lib["tracks"] if x["id"] == music["track_id"]), None)
         if track is None or not Path(track["path"]).exists():
-            raise AudioError(f"Music track {music['track_id']} is missing from the library.")
+            # The MP3s aren't in git: a missing file means voice only, never a failed job.
+            music_warning = missing_music_warning(music["track_id"])
+            await emit(redis, jid, labels["track"], STARTED, f"Mixing voice and music{label} — ⚠ {music_warning}",
+                       detail="Copy the music library MP3s into music_library/ (see the README).", percent=10)
+            music = None
+    if music:
         bed_wav, bed_mp3 = out_dir / "music.wav", out_dir / "music.mp3"
         loop = await build_bed(Path(track["path"]), float(track.get("bpm") or 100), total, bed_wav)
         await audio._run("ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(bed_wav), "-c:a", "libmp3lame",
@@ -345,8 +363,8 @@ async def voice_reel(redis, jid: uuid.UUID, *, job: Job, project: Project, sv: S
         v = await session.get(Voicing, vid)
         v.status, v.segments, v.wav_path, v.mp3_path = "done", results, str(main_wav), str(main_mp3)
         v.duration_s, v.has_red_flags, v.cost_usd, v.music = round(length, 3), red, round(cost, 6), music
-        if shortens:
-            v.note = f"Script shortened {shortens}× to fit"
+        v.note = " · ".join(x for x in [f"Script shortened {shortens}× to fit" if shortens else None,
+                                        music_warning] if x) or None
         await session.commit()
         if shortens:  # keep the script view in step with the audio
             s = await session.get(ScriptVersion, sv.id)
@@ -360,6 +378,7 @@ async def voice_reel(redis, jid: uuid.UUID, *, job: Job, project: Project, sv: S
     await emit(redis, jid, labels["track"], DONE,
                f"Mixing voice and music{label} — {length:.1f} s, matches the video",
                detail=f"Voice: {voice} · {mixed} · cost ${cost:.4f}"
+                      + (f"\n⚠ {music_warning}" if music_warning else "")
                       + ("\n⚑ The voice was cut short; check it before Proceed." if red else ""),
                percent=100)
     async with SessionLocal() as session:

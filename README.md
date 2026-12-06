@@ -42,9 +42,8 @@ your computer.
    - `WEBHOOK_SECRET` and `FILE_URL_SECRET`: two different long random strings.
 
    To make a random value: `python -c "import secrets; print(secrets.token_hex(24))"`.
-3. Copy the music library MP3s into `music_library/` (see "Music library" below). Until you do, send
-   `"music": "none"` (or switch music off in the console): a job that needs a missing track fails with
-   "Music track … is missing from the library".
+3. Copy the music library MP3s into `music_library/` (see "Music library" below). Until you do, reel
+   videos are made without music, with a warning (see below).
 4. Start it: `docker compose up -d --build`. The database tables are created on the first start.
 
 ### Everyday commands
@@ -101,8 +100,10 @@ service per video.
   `music_library/README.md`.
 - **Not in git:** the MP3 files themselves (`music_library/*.mp3`, and the `_raw/` build folder), because
   of their size. Copy the MP3s into `music_library/` separately (same file names as in `library.json`),
-  or build your own library with the script. Without them, use `"music": "none"`: a job that picks a
-  missing track fails with "Music track … is missing from the library".
+  or build your own library with the script.
+- **If a track's MP3 is missing**, the job doesn't fail: the voiceover is made **without music**, and
+  the warning "Music track … is missing from the library; made without music." appears in the live
+  feed, in the job details (the console) and in the API result's `warnings`.
 
 ### Deploying to a server
 

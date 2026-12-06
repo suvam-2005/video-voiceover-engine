@@ -23,6 +23,7 @@ from app.pipeline.deliver import file_base
 from app.pipeline.delivery_tasks import run_merge
 from app.pipeline.events import DONE, FAILED, STARTED, emit
 from app.pipeline.generate import generate_script
+from app.pipeline.reel_voice import music_warnings
 from app.pipeline.voice import FORM_LABEL, VoiceFailed, default_voice, forms_for, regenerate_line
 from app.v1.service import publish_final, refresh_positions
 from app.v1.urlguard import URLProblem, fetch
@@ -141,8 +142,9 @@ async def step_script_and_voice(redis, jid: uuid.UUID, version: int, regen: dict
 async def step_rescue(redis, jid: uuid.UUID, voicing: Voicing) -> tuple[Voicing, list[str]]:
     """Any line cut short gets one automatic line regenerate; still red → a warning."""
     if getattr(voicing, "style", None) == "reel":  # one take: the whole script was already shortened twice before the fade
-        return voicing, (["The voiceover was still too long after two shorter rewrites; it is sped up slightly and "
-                          "fades out just before the end."] if voicing.has_red_flags else [])
+        return voicing, music_warnings(voicing) + (
+            ["The voiceover was still too long after two shorter rewrites; it is sped up slightly and "
+             "fades out just before the end."] if voicing.has_red_flags else [])
     red = [s["index"] for s in voicing.segments or [] if s.get("flag") == "red"]
     current = voicing
     for index in red:

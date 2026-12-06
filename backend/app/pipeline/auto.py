@@ -23,7 +23,7 @@ from app.pipeline.deliver import file_base
 from app.pipeline.delivery_tasks import run_merge
 from app.pipeline.events import DONE, FAILED, STARTED, emit
 from app.pipeline.generate import generate_script
-from app.pipeline.reel_voice import music_warnings
+from app.pipeline.reel_voice import keeps_original_when_music_missing, music_warnings
 from app.pipeline.voice import FORM_LABEL, VoiceFailed, default_voice, forms_for, regenerate_line
 from app.v1.service import publish_final, refresh_positions
 from app.v1.urlguard import URLProblem, fetch
@@ -182,6 +182,8 @@ async def step_merge(redis, jid: uuid.UUID, voicing: Voicing) -> None:
         sv = await session.scalar(select(ScriptVersion).where(
             ScriptVersion.job_id == jid, ScriptVersion.version == voicing.version))
         keep = bool(job.keep_original_audio) and bool(job.has_audio)
+        if music_warnings(voicing):  # the music track was missing: keep the original sound unless told not to
+            keep = keeps_original_when_music_missing(job)
         out = Output(job_id=jid, voicing_id=voicing.id, version=voicing.version, voice=voicing.voice,
                      form=voicing.form, keep_original_audio=keep, status="running",
                      file_base=file_base(project.name, sv.script["icp"], sv.script["language"], voicing.version,

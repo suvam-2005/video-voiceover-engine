@@ -225,8 +225,17 @@ def line_results(lines: list[dict], parts, starts: list[float], lengths: list[fl
 MISSING_MUSIC = "is missing from the library; made without music"
 
 
-def missing_music_warning(track_id: str) -> str:
-    return f"Music track {track_id} {MISSING_MUSIC}."
+KEPT_SOUND = "The video's original sound is kept, ducked under the voice."
+
+
+def missing_music_warning(track_id: str, keeps_sound: bool = False) -> str:
+    return f"Music track {track_id} {MISSING_MUSIC}." + (f" {KEPT_SOUND}" if keeps_sound else "")
+
+
+def keeps_original_when_music_missing(job) -> bool:
+    """Without music the default is to keep the video's own sound (ducked, as in Phase 6), if it has
+    any; a caller who explicitly sent keep_original_audio=false still gets voice only."""
+    return bool(job.has_audio) and (getattr(job, "request", None) or {}).get("keep_original_audio") is not False
 
 
 def music_warnings(voicing) -> list[str]:
@@ -332,7 +341,7 @@ async def voice_reel(redis, jid: uuid.UUID, *, job: Job, project: Project, sv: S
         track = next((x for x in lib["tracks"] if x["id"] == music["track_id"]), None)
         if track is None or not Path(track["path"]).exists():
             # The MP3s aren't in git: a missing file means voice only, never a failed job.
-            music_warning = missing_music_warning(music["track_id"])
+            music_warning = missing_music_warning(music["track_id"], keeps_original_when_music_missing(job))
             await emit(redis, jid, labels["track"], STARTED, f"Mixing voice and music{label} — ⚠ {music_warning}",
                        detail="Copy the music library MP3s into music_library/ (see the README).", percent=10)
             music = None

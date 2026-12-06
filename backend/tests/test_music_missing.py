@@ -1,6 +1,9 @@
 """A music track listed in library.json whose MP3 is missing (the MP3s aren't in git) never fails the
 job: the voiceover is made without music, with the same warning in the live feed, the job details
-(the voicing's note) and the API result's warnings."""
+(the voicing's note) and the API result's warnings. Without music, the video's own sound is kept and
+ducked under the voice (as in Phase 6) unless the caller explicitly sent keep_original_audio=false."""
+
+import pytest
 
 import json
 import shutil
@@ -16,22 +19,21 @@ from app.config import settings
 from app.db import SessionLocal
 from app.models import Job, JobEvent, JobState, Output, Upload, Voicing
 from app.pipeline import auto
-from app.pipeline.reel_voice import missing_music_warning, music_warnings
+from app.pipeline.reel_voice import KEPT_SOUND, keeps_original_when_music_missing, missing_music_warning, music_warnings
 from app.v1 import service
 from tests.test_api_v1 import FakeQueue, body, purge, run
 
 TRACK = "zz-test-01"  # listed in the test library, no MP3 on disk
 WARNING = f"Music track {TRACK} is missing from the library; made without music."
+WARNING_KEPT = f"{WARNING} The video's original sound is kept, ducked under the voice."
 
 REEL = {"hook_formula": "Question", "central_proposition": "A first home with a rooftop pool.", "accuracy_notes": [],
         "lines": [
             {"part": "hook", "text": "Still renting?", "spoken": "Still renting?", "spoken_roman": None},
-            {"part": "proof", "text": "Two and three BHK homes, with a rooftop pool.",
-             "spoken": "Two and three BHK homes, with a rooftop pool.", "spoken_roman": None},
-            {"part": "aside", "text": "Yes, really.", "spoken": "Yes, really.", "spoken_roman": None},
+            {"part": "proof", "text": "A rooftop pool.", "spoken": "A rooftop pool.", "spoken_roman": None},
+            {"part": "aside", "text": "Yes.", "spoken": "Yes.", "spoken_roman": None},
             {"part": "tagline", "text": "Space to grow.", "spoken": "Space to grow.", "spoken_roman": None},
-            {"part": "cta", "text": "Book your site visit today.", "spoken": "Book your site visit today.",
-             "spoken_roman": None}]}
+            {"part": "cta", "text": "Book a visit.", "spoken": "Book a visit.", "spoken_roman": None}]}
 
 
 async def fake_chat(messages, *, schema_name=None, **kw):
@@ -46,6 +48,9 @@ async def fake_chat(messages, *, schema_name=None, **kw):
 
 def test_warning_text_and_how_it_is_read_back():
     assert missing_music_warning(TRACK) == WARNING
+    assert missing_music_warning(TRACK, keeps_sound=True) == WARNING_KEPT and KEPT_SOUND in WARNING_KEPT
+    V0 = type("V0", (), {"note": WARNING_KEPT})
+    assert music_warnings(V0()) == [WARNING_KEPT]
 
     class V:
         note = f"Script shortened 1× to fit · {WARNING}"
@@ -54,7 +59,23 @@ def test_warning_text_and_how_it_is_read_back():
     assert music_warnings(V()) == []
 
 
-def test_missing_music_file_makes_the_video_without_music(monkeypatch, tmp_path):
+@pytest.mark.parametrize("has_audio, request_keep, keeps", [
+    (True, None, True),     # default: keep the original sound
+    (True, False, False),   # the caller said no: voice only
+    (True, True, True),
+    (False, None, False),   # nothing to keep
+])
+def test_when_the_original_sound_is_kept(has_audio, request_keep, keeps):
+    req = {} if request_keep is None else {"keep_original_audio": request_keep}
+    job = type("J", (), {"has_audio": has_audio, "request": req})()
+    assert keeps_original_when_music_missing(job) is keeps
+
+
+@pytest.mark.parametrize("request_keep, warning, original", [
+    (None, WARNING_KEPT, "kept"),     # left out: the original sound is kept, ducked under the voice
+    (False, WARNING, "removed"),      # explicitly false: voice only
+])
+def test_missing_music_file_makes_the_video_without_music(monkeypatch, tmp_path, request_keep, warning, original):
     from app.ai import json_call
     real_call_json = json_call.call_json
 
@@ -94,7 +115,8 @@ def test_missing_music_file_makes_the_video_without_music(monkeypatch, tmp_path)
         try:
             _, created = await service.create(
                 body(video_url=None, upload_id="upl_nomusic", client_reference="t-nomusic", style="reel",
-                     music="auto"), "tester", redis, FakeQueue())
+                     music="auto", **({} if request_keep is None else {"keep_original_audio": request_keep})),
+                "tester", redis, FakeQueue())
             jid = created["id"]
             await auto.api_pipeline({"redis": redis}, jid, 1, None)
             async with SessionLocal() as s:
@@ -107,14 +129,21 @@ def test_missing_music_file_makes_the_video_without_music(monkeypatch, tmp_path)
             # the job finished (it used to fail with "Music track … is missing from the library.")
             assert job.state == JobState.DONE, (job.error_code, job.error)
             assert result["status"] == "done" and result["files"]["video_url"]
-            # API result warnings
-            assert WARNING in result["warnings"]
+            # API result warnings (exact text)
+            assert result["warnings"] == [warning]
             # job details: the voicing has no music and its note carries the warning
-            assert voicing.music is None and WARNING in (voicing.note or "")
+            assert voicing.music is None and warning in (voicing.note or "")
             assert result["summary"]["music"] is None
             # live feed
-            assert any(WARNING in (e.message or "") for e in events)
-            assert any(WARNING in (e.detail or "") for e in events if e.status == "done")
+            assert any(warning in (e.message or "") for e in events)
+            assert any(warning in (e.detail or "") for e in events if e.status == "done")
+            # the original sound: kept and ducked (Phase 6 levels), or removed when the caller said so
+            assert result["summary"]["original_audio"] == original
+            assert out.keep_original_audio is (original == "kept")
+            if original == "kept":
+                assert "under the voice" in out.note and "in pauses" in out.note
+            else:
+                assert "voice only" in out.note
             # the final video exists and matches the video length
             assert out and Path(out.path).exists() and abs(out.duration_s - 10.0) <= 0.05
         finally:

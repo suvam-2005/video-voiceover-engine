@@ -245,7 +245,7 @@ While waiting: `queue_position` (1 = next). While working: `stage` shows the cur
 }
 ```
 
-- `warnings`: things worth a look, e.g. a line still cut short after the automatic fix, or "Music track … is missing from the library; made without music." when a library MP3 isn't on the server (the job still finishes, without music).
+- `warnings`: things worth a look, e.g. a line still cut short after the automatic fix, or "Music track … is missing from the library; made without music." when a library MP3 isn't on the server. The job still finishes without music; if the video has sound and `keep_original_audio` wasn't sent as `false`, the original sound is kept, ducked under the voice, and the warning adds "The video's original sound is kept, ducked under the voice."
 - `accuracy_notes`: what the script writer left out or flagged for checking. Show these to a human before publishing.
 - `unverified_numbers`: numbers in the script that weren't found in your facts.
 - `summary.style`: for Hinglish, `devanagari_mix` or `all_roman` (server setting). (Unchanged; the voiceover style is `summary.voiceover_style`.)

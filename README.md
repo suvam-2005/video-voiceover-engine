@@ -43,7 +43,7 @@ your computer.
 
    To make a random value: `python -c "import secrets; print(secrets.token_hex(24))"`.
 3. Copy the music library MP3s into `music_library/` (see "Music library" below). Until you do, reel
-   videos are made without music, with a warning (see below).
+   videos are made without music (keeping the video's own sound under the voice), with a warning.
 4. Start it: `docker compose up -d --build`. The database tables are created on the first start.
 
 ### Everyday commands
@@ -101,9 +101,13 @@ service per video.
 - **Not in git:** the MP3 files themselves (`music_library/*.mp3`, and the `_raw/` build folder), because
   of their size. Copy the MP3s into `music_library/` separately (same file names as in `library.json`),
   or build your own library with the script.
-- **If a track's MP3 is missing**, the job doesn't fail: the voiceover is made **without music**, and
-  the warning "Music track … is missing from the library; made without music." appears in the live
-  feed, in the job details (the console) and in the API result's `warnings`.
+- **If a track's MP3 is missing**, the job doesn't fail: the voiceover is made **without music**.
+  If the video has its own sound, that sound is **kept and ducked under the voice** (as for a video
+  without music: quiet while the voice speaks, louder in the pauses). The warning "Music track … is
+  missing from the library; made without music. The video's original sound is kept, ducked under the
+  voice." appears in the live feed, in the job details (the console) and in the API result's
+  `warnings` (the second sentence only when the sound is kept). A request that explicitly sends
+  `"keep_original_audio": false` still gets voice only.
 
 ### Deploying to a server
 
@@ -212,7 +216,7 @@ with a `422 validation_error` naming the field, so a typo never goes unnoticed.
 | `mood` | string | no | `auto`, `energetic`, `luxurious`, `warm`, `calm`, `professional`, `family`, `indian` | `auto` |
 | `style` | string | no | `reel` (story-first, one take, music), `synced` (line by line to the scenes) | `reel` |
 | `music` | string or object | no | `"auto"`, `"none"`, or `{"mood": "<library music mood>"}` (expert override) | `"auto"` for reel, `"none"` for synced |
-| `keep_original_audio` | boolean | no | `true` / `false` | `false` with music (voice + music only), `true` without music |
+| `keep_original_audio` | boolean | no | `true` / `false` | `false` with music (voice + music only), `true` without music (also when a missing music file means no music) |
 | `voice` | string | no | one of the 30 Gemini voices, e.g. `Kore` (firm), `Puck` (upbeat), `Charon` (informative), `Aoede` (breezy) | server default (`TTS_VOICE`) |
 | `pronunciation` | string | no | how to say names, e.g. `Candolim = "kan-DOH-lim"` (several: separate with `;`); text without `=` means how to say the project name (max 200). **Voice only:** the spoken text uses this spelling, the written script always keeps the normal spelling | none |
 | `mode` | string | no | `final` (straight to the video) or `preview` (stop at `preview_ready` with the script and audio; then approve or regenerate) | `final` |

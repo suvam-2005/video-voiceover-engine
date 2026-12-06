@@ -1,0 +1,112 @@
+name: video_voiceover
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    volumes:
+      - redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  api:
+    build: ./backend
+    image: video_voiceover-backend
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      WATCHFILES_FORCE_POLLING: "true"
+    command: sh -c "alembic upgrade head && exec uvicorn app.main:asgi --host 0.0.0.0 --port 8000 --reload --reload-dir app --timeout-graceful-shutdown 5"
+    volumes:
+      - ./backend:/app
+      - ./storage:/storage
+      - ./tools:/tools:ro
+      - ./examples:/examples:ro
+      - ./music_library:/music_library:ro
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "sh", "/app/healthcheck.sh", "curl", "-fsS", "-m", "3", "http://localhost:8000/health"]
+      interval: 5s
+      timeout: 10s
+      retries: 30
+
+  worker:
+    image: video_voiceover-backend
+    restart: unless-stopped
+    env_file: .env
+    command: arq app.worker.WorkerSettings
+    volumes:
+      - ./backend:/app
+      - ./storage:/storage
+      - ./music_library:/music_library:ro
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "env", "CHECK_TIMEOUT=8", "sh", "/app/healthcheck.sh", "arq", "app.worker.WorkerSettings", "--check"]
+      interval: 15s
+      timeout: 15s
+      retries: 10
+      start_period: 15s
+
+  api-worker:
+    # Change 1: API voiceovers, MAX_CONCURRENT_JOBS at a time, on their own queue.
+    image: video_voiceover-backend
+    restart: unless-stopped
+    env_file: .env
+    command: arq app.api_worker.WorkerSettings
+    volumes:
+      - ./backend:/app
+      - ./storage:/storage
+      - ./music_library:/music_library:ro
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "env", "CHECK_TIMEOUT=8", "sh", "/app/healthcheck.sh", "arq", "app.api_worker.WorkerSettings", "--check"]
+      interval: 15s
+      timeout: 15s
+      retries: 10
+      start_period: 15s
+
+  frontend:
+    build: ./frontend
+    restart: unless-stopped
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    ports:
+      - "5173:5173"
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:5173/"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+volumes:
+  pgdata:
+  redisdata:

@@ -1,0 +1,663 @@
+[
+  {
+    "name": "create_voiceover",
+    "description": "Create a finished property video with an AI voiceover, fully automatically: the engine watches the video, writes a script for the chosen buyer type and language from the given facts, voices it, fits it to the video's exact length, and merges it in. Returns at once with an id and status 'queued'; the result takes about 1-3 minutes per minute of video. Then call get_voiceover_status with the id until status is 'done' or 'failed' (wait about 20-30 seconds between checks), or rely on the webhook. With mode 'preview' it stops earlier at status 'preview_ready' (script + audio to review) until approve_voiceover is called. Use validate_voiceover_request first if unsure the request is complete.",
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "icp",
+        "language",
+        "project",
+        "cta",
+        "contact"
+      ],
+      "properties": {
+        "video_url": {
+          "type": "string",
+          "description": "Public http(s) URL of the finished property video (no voiceover yet). Max 5 minutes, 500 MB. Private/internal addresses are refused. Send exactly one of video_url or upload_id."
+        },
+        "upload_id": {
+          "type": "string",
+          "description": "Instead of video_url: the id returned by POST /v1/uploads after uploading the file. Single use."
+        },
+        "icp": {
+          "type": "string",
+          "enum": [
+            "first_time_buyer",
+            "family_upgrade",
+            "lifestyle_upgrade",
+            "first_time_investor",
+            "seasoned_investor",
+            "nri_investment",
+            "nri_home_buyer",
+            "second_home"
+          ],
+          "description": "Who the video is for (Ideal Customer Profile). Pick the one that matches the campaign: first_time_buyer = First-time buyer (leans on: Owning a first home, manageable budget, trusted developer, RERA); family_upgrade = Family upgrade (1 BHK → 2 BHK → 3 BHK) (leans on: More space, kids' facilities, schools nearby, safety); lifestyle_upgrade = Lifestyle upgrade (₹2–5 Cr) (leans on: Design, privacy, quality finishes, premium address); first_time_investor = First-time investor (leans on: Clear pricing, location growth drivers, developer trust; no promised returns); seasoned_investor = Seasoned investor (leans on: Hard numbers: price per sq ft, payment plan, documented demand; short and factual); nri_investment = NRIs (investment) (leans on: Buying from abroad with confidence, transparent process, developer credibility); nri_home_buyer = NRI home buyers (leans on: A home to come back to, family nearby, hassle-free remote purchase); second_home = Second home (leans on: Getaway feel, nature, views, weekend living)."
+        },
+        "language": {
+          "type": "string",
+          "enum": [
+            "english",
+            "hindi",
+            "hinglish"
+          ],
+          "description": "Voiceover language. english = Indian English; hindi = everyday Hindi (written in Devanagari by the engine); hinglish = Hindi-English mix as in Indian property ads."
+        },
+        "project": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "The project facts the script may use. Send EXACTLY ONE of facts or knowledge_md. Never invent facts: the script only says what is here.",
+          "properties": {
+            "facts": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "project_name": {
+                  "type": "string",
+                  "description": "Project name. REQUIRED. Example: Green Meadows"
+                },
+                "developer": {
+                  "type": "string",
+                  "description": "Developer / builder name. REQUIRED. Example: ABC Developers"
+                },
+                "location": {
+                  "type": "string",
+                  "description": "Location (locality and city). REQUIRED. Example: Rajarhat, Kolkata"
+                },
+                "property_type": {
+                  "type": "string",
+                  "description": "Property type and configurations. REQUIRED. Example: 2 and 3 BHK apartments"
+                },
+                "highlights": {
+                  "type": "string",
+                  "description": "Two or three highlights to mention. REQUIRED. Example: 5 min from the metro, rooftop pool, large windows"
+                },
+                "possession": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Possession status or expected possession date. Optional; omit or null if unknown. Example: Ready to move, or December 2028"
+                },
+                "price_payment": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Starting price and payment plan. Optional; omit or null if unknown. Example: From ₹65 lakh, 20:80 plan"
+                },
+                "rera": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "RERA registration number. Optional; omit or null if unknown. Example: WBRERA/P/KOL/2025/001234"
+                },
+                "track_record": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Developer track record. Optional; omit or null if unknown. Example: 25 years, 40 projects delivered"
+                },
+                "must_not_say": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Anything the script must not say. Optional; omit or null if unknown. Example: Don't mention the price Things the script must avoid saying."
+                },
+                "demand_data": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Documented rental or demand data. Optional; only used for icp first_time_investor, seasoned_investor, nri_investment. Example: Leave blank and the script will say nothing about returns"
+                },
+                "nri_support": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "NRI support offered. Optional; only used for icp nri_investment, nri_home_buyer. Example: Remote booking, NRI home loans"
+                },
+                "views": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Views or natural surroundings. Optional; only used for icp second_home. Example: Lake-facing towers, hill views from upper floors"
+                }
+              },
+              "required": [
+                "project_name",
+                "developer",
+                "location",
+                "property_type",
+                "highlights"
+              ],
+              "description": "Structured facts (preferred). The 5 required ones must be filled."
+            },
+            "knowledge_md": {
+              "type": "string",
+              "description": "Alternative to facts: the full text of the project's video_generation.md. If it lacks any of the 5 key facts, the job fails with error missing_facts listing them; then resend with facts_supplement."
+            },
+            "facts_supplement": {
+              "type": "object",
+              "description": "Only with knowledge_md: values for missing key facts. Allowed keys: project_name, developer, location, property_type, highlights."
+            },
+            "name": {
+              "type": "string",
+              "description": "Only with knowledge_md: project name for file names (facts.project_name is used otherwise)."
+            }
+          }
+        },
+        "cta": {
+          "type": "string",
+          "enum": [
+            "whatsapp",
+            "site_visit",
+            "brochure",
+            "pricing"
+          ],
+          "description": "Call to action at the end: whatsapp = WhatsApp enquiry; site_visit = Site visit; brochure = Brochure; pricing = Pricing enquiry."
+        },
+        "contact": {
+          "type": "string",
+          "description": "Contact the script says/shows: a 10-digit Indian mobile number (with or without +91), a website, or an email. whatsapp and site_visit need a mobile number."
+        },
+        "voice": {
+          "type": "string",
+          "enum": [
+            "Zephyr",
+            "Puck",
+            "Charon",
+            "Kore",
+            "Fenrir",
+            "Leda",
+            "Orus",
+            "Aoede",
+            "Callirrhoe",
+            "Autonoe",
+            "Enceladus",
+            "Iapetus",
+            "Umbriel",
+            "Algieba",
+            "Despina",
+            "Erinome",
+            "Algenib",
+            "Rasalgethi",
+            "Laomedeia",
+            "Achernar",
+            "Alnilam",
+            "Schedar",
+            "Gacrux",
+            "Pulcherrima",
+            "Achird",
+            "Zubenelgenubi",
+            "Vindemiatrix",
+            "Sadachbia",
+            "Sadaltager",
+            "Sulafat"
+          ],
+          "description": "Optional narrator voice (default from the engine's settings). Suggested: Kore (firm), Puck (upbeat), Charon (informative), Aoede (breezy)."
+        },
+        "pronunciation": {
+          "type": "string",
+          "description": "Optional: how to say names the voice may get wrong, e.g. 'Candolim = \"kan-DOH-lim\"' (text without '=' means how to say the project name). Changes only what the voice says; the written script keeps the normal spelling."
+        },
+        "style": {
+          "type": "string",
+          "enum": [
+            "reel",
+            "synced"
+          ],
+          "description": "Optional, default 'reel': a story-first social-media reel voiceover (hook, stacked facts, tagline, call to action) read in one continuous take over background music. 'synced' = the older line-by-line voiceover timed to each scene, no music by default."
+        },
+        "mood": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "energetic",
+            "luxurious",
+            "warm",
+            "calm",
+            "professional",
+            "family",
+            "indian"
+          ],
+          "description": "Optional, default 'auto': how the voiceover should FEEL. It sets the music style, the voice's tone and the script's tone; the buyer type (icp) still decides which facts and benefits lead. Choices: auto = Auto (recommended): Default. The engine picks the feel from the buyer type (ICP) and what the video shows.; energetic = Energetic & exciting: Fast, exciting launch-style feel: brisk, smiling voice; upbeat feel-good or modern confident music. Good for fast-cut videos and offers.; luxurious = Luxurious & elegant: Premium or high-end property: polished, slower, refined voice; elegant cinematic music; understated words, no hype.; warm = Warm & emotional: Emotional story of home and family: warm, sincere voice; gentle piano or warm acoustic music.; calm = Calm & relaxed: Holiday or retreat feel: soft, unhurried voice; chill tropical music. Good for beach, nature and second homes.; professional = Confident & professional: Fact-led, businesslike feel for investors: clear, measured voice; minimal tech or modern confident music; numbers first.; family = Happy & family-friendly: Cheerful family feel: bright, friendly voice; feel-good or warm acoustic music; everyday family moments.; indian = Indian touch: Rooted, familiar Indian feel: warm conversational voice; modern music with an Indian touch (sitar, flute, tabla). With music 'none' the mood still shapes the voice and script; in 'synced' style it sets only the voice and script tone."
+        },
+        "hinglish_style": {
+          "type": "string",
+          "enum": [
+            "devanagari_mix",
+            "all_roman"
+          ],
+          "description": "Optional, Hinglish only, default 'devanagari_mix': the voice reads the Hindi words written in Devanagari, so they sound Hindi (recommended). 'all_roman' voices everything from Roman letters; use it only if explicitly wanted. Hinglish scripts are Hindi-led (about 60% Hindi words)."
+        },
+        "music": {
+          "description": "Optional background music. 'auto' (default for reel) picks a track from the built-in library to suit the video, the mood and the buyer type; 'none' (default for synced) = no music; or, for experts, {\"mood\": <library music mood>} to force one library music mood (this wins over the music the 'mood' field would choose).",
+          "oneOf": [
+            {
+              "type": "string",
+              "enum": [
+                "auto",
+                "none"
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "mood"
+              ],
+              "properties": {
+                "mood": {
+                  "type": "string",
+                  "enum": [
+                    "warm_acoustic_pop",
+                    "feelgood_uplifting",
+                    "elegant_cinematic",
+                    "modern_confident",
+                    "minimal_tech",
+                    "global_indian",
+                    "homecoming_piano",
+                    "chill_tropical"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "final",
+            "preview"
+          ],
+          "description": "Optional, default 'final': run straight through to the finished video. 'preview' stops when the script and the voiceover audio (voice + music) are ready: status becomes 'preview_ready' with preview.audio_url and the script, so the user can listen first. Then call approve_voiceover to make the final video, or regenerate_voiceover for another version (which also stops at preview_ready)."
+        },
+        "keep_original_audio": {
+          "type": "boolean",
+          "description": "Optional: keep the video's own sound quietly underneath. Default false when there is music (then it stays very low, about 8%), true when there is none (it dips while the voice speaks)."
+        },
+        "instruction": {
+          "type": "string",
+          "description": "Optional extra direction for the script, max 1000 characters, e.g. 'Mention the pool early; warm tone.' It can't add facts that aren't in project."
+        },
+        "callback_url": {
+          "type": "string",
+          "description": "Optional https URL to receive the signed final result (webhook)."
+        },
+        "client_reference": {
+          "type": "string",
+          "description": "Optional: your own id for this request; returned in every message about it."
+        },
+        "idempotency_key": {
+          "type": "string",
+          "description": "Optional but recommended: a unique key for this request so a retry never creates a duplicate."
+        }
+      }
+    }
+  },
+  {
+    "name": "validate_voiceover_request",
+    "description": "Check a create_voiceover request without creating anything or spending money: runs every field, facts, contact and URL-address check (nothing is downloaded). Returns {valid: true} or field-by-field errors to fix. Use it before create_voiceover when building a request from uncertain information.",
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "icp",
+        "language",
+        "project",
+        "cta",
+        "contact"
+      ],
+      "properties": {
+        "video_url": {
+          "type": "string",
+          "description": "Public http(s) URL of the finished property video (no voiceover yet). Max 5 minutes, 500 MB. Private/internal addresses are refused. Send exactly one of video_url or upload_id."
+        },
+        "upload_id": {
+          "type": "string",
+          "description": "Instead of video_url: the id returned by POST /v1/uploads after uploading the file. Single use."
+        },
+        "icp": {
+          "type": "string",
+          "enum": [
+            "first_time_buyer",
+            "family_upgrade",
+            "lifestyle_upgrade",
+            "first_time_investor",
+            "seasoned_investor",
+            "nri_investment",
+            "nri_home_buyer",
+            "second_home"
+          ],
+          "description": "Who the video is for (Ideal Customer Profile). Pick the one that matches the campaign: first_time_buyer = First-time buyer (leans on: Owning a first home, manageable budget, trusted developer, RERA); family_upgrade = Family upgrade (1 BHK → 2 BHK → 3 BHK) (leans on: More space, kids' facilities, schools nearby, safety); lifestyle_upgrade = Lifestyle upgrade (₹2–5 Cr) (leans on: Design, privacy, quality finishes, premium address); first_time_investor = First-time investor (leans on: Clear pricing, location growth drivers, developer trust; no promised returns); seasoned_investor = Seasoned investor (leans on: Hard numbers: price per sq ft, payment plan, documented demand; short and factual); nri_investment = NRIs (investment) (leans on: Buying from abroad with confidence, transparent process, developer credibility); nri_home_buyer = NRI home buyers (leans on: A home to come back to, family nearby, hassle-free remote purchase); second_home = Second home (leans on: Getaway feel, nature, views, weekend living)."
+        },
+        "language": {
+          "type": "string",
+          "enum": [
+            "english",
+            "hindi",
+            "hinglish"
+          ],
+          "description": "Voiceover language. english = Indian English; hindi = everyday Hindi (written in Devanagari by the engine); hinglish = Hindi-English mix as in Indian property ads."
+        },
+        "project": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "The project facts the script may use. Send EXACTLY ONE of facts or knowledge_md. Never invent facts: the script only says what is here.",
+          "properties": {
+            "facts": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "project_name": {
+                  "type": "string",
+                  "description": "Project name. REQUIRED. Example: Green Meadows"
+                },
+                "developer": {
+                  "type": "string",
+                  "description": "Developer / builder name. REQUIRED. Example: ABC Developers"
+                },
+                "location": {
+                  "type": "string",
+                  "description": "Location (locality and city). REQUIRED. Example: Rajarhat, Kolkata"
+                },
+                "property_type": {
+                  "type": "string",
+                  "description": "Property type and configurations. REQUIRED. Example: 2 and 3 BHK apartments"
+                },
+                "highlights": {
+                  "type": "string",
+                  "description": "Two or three highlights to mention. REQUIRED. Example: 5 min from the metro, rooftop pool, large windows"
+                },
+                "possession": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Possession status or expected possession date. Optional; omit or null if unknown. Example: Ready to move, or December 2028"
+                },
+                "price_payment": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Starting price and payment plan. Optional; omit or null if unknown. Example: From ₹65 lakh, 20:80 plan"
+                },
+                "rera": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "RERA registration number. Optional; omit or null if unknown. Example: WBRERA/P/KOL/2025/001234"
+                },
+                "track_record": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Developer track record. Optional; omit or null if unknown. Example: 25 years, 40 projects delivered"
+                },
+                "must_not_say": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Anything the script must not say. Optional; omit or null if unknown. Example: Don't mention the price Things the script must avoid saying."
+                },
+                "demand_data": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Documented rental or demand data. Optional; only used for icp first_time_investor, seasoned_investor, nri_investment. Example: Leave blank and the script will say nothing about returns"
+                },
+                "nri_support": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "NRI support offered. Optional; only used for icp nri_investment, nri_home_buyer. Example: Remote booking, NRI home loans"
+                },
+                "views": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Views or natural surroundings. Optional; only used for icp second_home. Example: Lake-facing towers, hill views from upper floors"
+                }
+              },
+              "required": [
+                "project_name",
+                "developer",
+                "location",
+                "property_type",
+                "highlights"
+              ],
+              "description": "Structured facts (preferred). The 5 required ones must be filled."
+            },
+            "knowledge_md": {
+              "type": "string",
+              "description": "Alternative to facts: the full text of the project's video_generation.md. If it lacks any of the 5 key facts, the job fails with error missing_facts listing them; then resend with facts_supplement."
+            },
+            "facts_supplement": {
+              "type": "object",
+              "description": "Only with knowledge_md: values for missing key facts. Allowed keys: project_name, developer, location, property_type, highlights."
+            },
+            "name": {
+              "type": "string",
+              "description": "Only with knowledge_md: project name for file names (facts.project_name is used otherwise)."
+            }
+          }
+        },
+        "cta": {
+          "type": "string",
+          "enum": [
+            "whatsapp",
+            "site_visit",
+            "brochure",
+            "pricing"
+          ],
+          "description": "Call to action at the end: whatsapp = WhatsApp enquiry; site_visit = Site visit; brochure = Brochure; pricing = Pricing enquiry."
+        },
+        "contact": {
+          "type": "string",
+          "description": "Contact the script says/shows: a 10-digit Indian mobile number (with or without +91), a website, or an email. whatsapp and site_visit need a mobile number."
+        },
+        "voice": {
+          "type": "string",
+          "enum": [
+            "Zephyr",
+            "Puck",
+            "Charon",
+            "Kore",
+            "Fenrir",
+            "Leda",
+            "Orus",
+            "Aoede",
+            "Callirrhoe",
+            "Autonoe",
+            "Enceladus",
+            "Iapetus",
+            "Umbriel",
+            "Algieba",
+            "Despina",
+            "Erinome",
+            "Algenib",
+            "Rasalgethi",
+            "Laomedeia",
+            "Achernar",
+            "Alnilam",
+            "Schedar",
+            "Gacrux",
+            "Pulcherrima",
+            "Achird",
+            "Zubenelgenubi",
+            "Vindemiatrix",
+            "Sadachbia",
+            "Sadaltager",
+            "Sulafat"
+          ],
+          "description": "Optional narrator voice (default from the engine's settings). Suggested: Kore (firm), Puck (upbeat), Charon (informative), Aoede (breezy)."
+        },
+        "pronunciation": {
+          "type": "string",
+          "description": "Optional: how to say names the voice may get wrong, e.g. 'Candolim = \"kan-DOH-lim\"' (text without '=' means how to say the project name). Changes only what the voice says; the written script keeps the normal spelling."
+        },
+        "style": {
+          "type": "string",
+          "enum": [
+            "reel",
+            "synced"
+          ],
+          "description": "Optional, default 'reel': a story-first social-media reel voiceover (hook, stacked facts, tagline, call to action) read in one continuous take over background music. 'synced' = the older line-by-line voiceover timed to each scene, no music by default."
+        },
+        "mood": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "energetic",
+            "luxurious",
+            "warm",
+            "calm",
+            "professional",
+            "family",
+            "indian"
+          ],
+          "description": "Optional, default 'auto': how the voiceover should FEEL. It sets the music style, the voice's tone and the script's tone; the buyer type (icp) still decides which facts and benefits lead. Choices: auto = Auto (recommended): Default. The engine picks the feel from the buyer type (ICP) and what the video shows.; energetic = Energetic & exciting: Fast, exciting launch-style feel: brisk, smiling voice; upbeat feel-good or modern confident music. Good for fast-cut videos and offers.; luxurious = Luxurious & elegant: Premium or high-end property: polished, slower, refined voice; elegant cinematic music; understated words, no hype.; warm = Warm & emotional: Emotional story of home and family: warm, sincere voice; gentle piano or warm acoustic music.; calm = Calm & relaxed: Holiday or retreat feel: soft, unhurried voice; chill tropical music. Good for beach, nature and second homes.; professional = Confident & professional: Fact-led, businesslike feel for investors: clear, measured voice; minimal tech or modern confident music; numbers first.; family = Happy & family-friendly: Cheerful family feel: bright, friendly voice; feel-good or warm acoustic music; everyday family moments.; indian = Indian touch: Rooted, familiar Indian feel: warm conversational voice; modern music with an Indian touch (sitar, flute, tabla). With music 'none' the mood still shapes the voice and script; in 'synced' style it sets only the voice and script tone."
+        },
+        "hinglish_style": {
+          "type": "string",
+          "enum": [
+            "devanagari_mix",
+            "all_roman"
+          ],
+          "description": "Optional, Hinglish only, default 'devanagari_mix': the voice reads the Hindi words written in Devanagari, so they sound Hindi (recommended). 'all_roman' voices everything from Roman letters; use it only if explicitly wanted. Hinglish scripts are Hindi-led (about 60% Hindi words)."
+        },
+        "music": {
+          "description": "Optional background music. 'auto' (default for reel) picks a track from the built-in library to suit the video, the mood and the buyer type; 'none' (default for synced) = no music; or, for experts, {\"mood\": <library music mood>} to force one library music mood (this wins over the music the 'mood' field would choose).",
+          "oneOf": [
+            {
+              "type": "string",
+              "enum": [
+                "auto",
+                "none"
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "mood"
+              ],
+              "properties": {
+                "mood": {
+                  "type": "string",
+                  "enum": [
+                    "warm_acoustic_pop",
+                    "feelgood_uplifting",
+                    "elegant_cinematic",
+                    "modern_confident",
+                    "minimal_tech",
+                    "global_indian",
+                    "homecoming_piano",
+                    "chill_tropical"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "final",
+            "preview"
+          ],
+          "description": "Optional, default 'final': run straight through to the finished video. 'preview' stops when the script and the voiceover audio (voice + music) are ready: status becomes 'preview_ready' with preview.audio_url and the script, so the user can listen first. Then call approve_voiceover to make the final video, or regenerate_voiceover for another version (which also stops at preview_ready)."
+        },
+        "keep_original_audio": {
+          "type": "boolean",
+          "description": "Optional: keep the video's own sound quietly underneath. Default false when there is music (then it stays very low, about 8%), true when there is none (it dips while the voice speaks)."
+        },
+        "instruction": {
+          "type": "string",
+          "description": "Optional extra direction for the script, max 1000 characters, e.g. 'Mention the pool early; warm tone.' It can't add facts that aren't in project."
+        },
+        "callback_url": {
+          "type": "string",
+          "description": "Optional https URL to receive the signed final result (webhook)."
+        },
+        "client_reference": {
+          "type": "string",
+          "description": "Optional: your own id for this request; returned in every message about it."
+        },
+        "idempotency_key": {
+          "type": "string",
+          "description": "Optional but recommended: a unique key for this request so a retry never creates a duplicate."
+        }
+      }
+    }
+  },
+  {
+    "name": "get_voiceover_status",
+    "description": "Get the status and result of a voiceover by id. status is queued (with queue_position), processing (with the current step), preview_ready (preview mode: preview.audio_url and script ready, waiting for approve_voiceover or regenerate_voiceover), done, failed or cancelled. When done, the result has time-limited download links (files.video_url MP4, files.audio_url MP3, files.script_url TXT), the script, hook_category, duration, cost, warnings and accuracy_notes. Report warnings and accuracy_notes to the user. If links have expired, call again for fresh ones. When failed, error.code says why (e.g. missing_facts, video_fetch_failed).",
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "The voiceover id from create_voiceover."
+        }
+      }
+    }
+  },
+  {
+    "name": "approve_voiceover",
+    "description": "Preview mode only: the user approved the previewed script and audio (status 'preview_ready'). Makes the final video from exactly that version. Returns at once (status 'queued' or 'processing'); then call get_voiceover_status until 'done' (files.video_url etc.) or 'failed'. Fails with not_in_preview if the voiceover isn't waiting at preview_ready.",
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "The voiceover id."
+        }
+      }
+    }
+  },
+  {
+    "name": "regenerate_voiceover",
+    "description": "Make a new version of a voiceover with a new script: allowed when it is done, preview_ready, or failed after scripting. In preview mode the new version stops at preview_ready again (listen, then approve); otherwise it runs to a new final video. With instruction, the change is applied and everything else kept (e.g. 'shorter opening, mention the metro'). Without instruction, a clearly different version is written (different opening angle, same facts). Then poll get_voiceover_status as for create_voiceover; the result's version number goes up.",
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "The voiceover id."
+        },
+        "instruction": {
+          "type": "string",
+          "description": "Optional change to apply, max 1000 characters. Omit for a clearly different version."
+        }
+      }
+    }
+  }
+]

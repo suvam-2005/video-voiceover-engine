@@ -1,0 +1,16 @@
+{
+  "upload_id": "upl_REPLACE_WITH_YOUR_UPLOAD_ID",
+  "icp": "second_home",
+  "language": "hinglish",
+  "project": {
+    "facts": {
+      "project_name": "Seabreeze Residences",
+      "developer": "Example Developers",
+      "location": "Candolim, Goa",
+      "property_type": "2 and 3 BHK apartments and 4 BHK penthouses with private pools, 180 homes across three mid-rise buildings",
+      "highlights": "Sea views from every home; rooftop infinity pool; the beach a short walk away; clubhouse with gym and co-working space; the first sea-facing project by Example Developers in Goa (developer's own claim)"
+    }
+  },
+  "cta": "whatsapp",
+  "contact": "+91 90000 00000"
+}

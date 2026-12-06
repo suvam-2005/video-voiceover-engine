@@ -1,0 +1,65 @@
+{
+  "_about": "The Mood question. Each mood sets how a voiceover FEELS: which library music moods it may use (in order of preference), the voice tone line (replaces the ICP tone line in the TTS instructions), a small speaking-speed factor (reel style only), and a tone line added to the script brief. The ICP still decides which facts and benefits matter. Edit freely; the ids are fixed. 'auto' = today's behaviour (ICP + video).",
+  "moods": {
+    "auto": {
+      "label": "Auto (recommended)",
+      "ai_description": "Default. The engine picks the feel from the buyer type (ICP) and what the video shows."
+    },
+    "energetic": {
+      "label": "Energetic & exciting",
+      "ai_description": "Fast, exciting launch-style feel: brisk, smiling voice; upbeat feel-good or modern confident music. Good for fast-cut videos and offers.",
+      "music_moods": ["feelgood_uplifting", "modern_confident"],
+      "voice_tone": "High energy, brisk, excited, smiling.",
+      "wps_factor": 1.05,
+      "script_tone": "Short punchy sentences, momentum, a sense of excitement."
+    },
+    "luxurious": {
+      "label": "Luxurious & elegant",
+      "ai_description": "Premium or high-end property: polished, slower, refined voice; elegant cinematic music; understated words, no hype.",
+      "music_moods": ["elegant_cinematic"],
+      "voice_tone": "Polished, slower, refined, confident.",
+      "wps_factor": 0.95,
+      "script_tone": "Understated and elegant: let the views and finishes speak, no hype words."
+    },
+    "warm": {
+      "label": "Warm & emotional",
+      "ai_description": "Emotional story of home and family: warm, sincere voice; gentle piano or warm acoustic music.",
+      "music_moods": ["homecoming_piano", "warm_acoustic_pop"],
+      "voice_tone": "Warm, sincere, gentle, heartfelt.",
+      "wps_factor": 0.97,
+      "script_tone": "Lean on the emotional story of home and family."
+    },
+    "calm": {
+      "label": "Calm & relaxed",
+      "ai_description": "Holiday or retreat feel: soft, unhurried voice; chill tropical music. Good for beach, nature and second homes.",
+      "music_moods": ["chill_tropical"],
+      "voice_tone": "Soft, relaxed, unhurried.",
+      "wps_factor": 0.93,
+      "script_tone": "Unhurried, sensory, a feeling of ease and escape."
+    },
+    "professional": {
+      "label": "Confident & professional",
+      "ai_description": "Fact-led, businesslike feel for investors: clear, measured voice; minimal tech or modern confident music; numbers first.",
+      "music_moods": ["minimal_tech", "modern_confident"],
+      "voice_tone": "Clear, confident, measured, businesslike.",
+      "wps_factor": 1.0,
+      "script_tone": "Lead with numbers and facts, minimal adjectives."
+    },
+    "family": {
+      "label": "Happy & family-friendly",
+      "ai_description": "Cheerful family feel: bright, friendly voice; feel-good or warm acoustic music; everyday family moments.",
+      "music_moods": ["feelgood_uplifting", "warm_acoustic_pop"],
+      "voice_tone": "Bright, friendly, cheerful, welcoming.",
+      "wps_factor": 1.0,
+      "script_tone": "Everyday family moments: space, safety, the kids, together."
+    },
+    "indian": {
+      "label": "Indian touch",
+      "ai_description": "Rooted, familiar Indian feel: warm conversational voice; modern music with an Indian touch (sitar, flute, tabla).",
+      "music_moods": ["global_indian"],
+      "voice_tone": "Warm, confident, with an easy Indian conversational feel.",
+      "wps_factor": 1.0,
+      "script_tone": "Rooted and familiar: home, belonging, pride."
+    }
+  }
+}

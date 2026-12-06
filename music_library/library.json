@@ -1,0 +1,1948 @@
+{
+  "source": "lyria-3-pro-preview via OpenRouter",
+  "tracks": [
+    {
+      "id": "fb-01",
+      "file": "fb-01.mp3",
+      "mood": "warm_acoustic_pop",
+      "icps": [
+        "first_time_buyer"
+      ],
+      "bpm": 96,
+      "energy": 3,
+      "instruments": [
+        "acoustic guitar",
+        "piano",
+        "soft kick and snare"
+      ],
+      "feel": "hopeful morning, gentle optimism",
+      "length_s": 181.2,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "A moderate warm light acoustic pop, hopeful, mid-tempo track at about 96 BPM. Lead instruments: acoustic guitar, piano, soft kick and snare. Feel: hopeful morning, gentle optimism. Instrumental only: no vocals, no singing, no humming, no choir, no spoken words, no vocal chops. Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover. Use a fresh chord progression and a softer, more spacious arrangement.",
+      "generation_id": "gen-1796477720-8B5YpS5lnhEV5cTNwf5q",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T13:36:18.052116+00:00",
+      "qc": {
+        "length_s": 181.2,
+        "peak_db": 0.271962,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -120.0,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.02
+    },
+    {
+      "id": "fb-02",
+      "file": "fb-02.mp3",
+      "mood": "warm_acoustic_pop",
+      "icps": [
+        "first_time_buyer"
+      ],
+      "bpm": 104,
+      "energy": 3,
+      "instruments": [
+        "piano",
+        "warm bass",
+        "brushed drums"
+      ],
+      "feel": "sunlit, friendly, steady groove",
+      "length_s": 177.0,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate warm light acoustic pop, hopeful, mid-tempo track at about 104 BPM. Lead instruments: piano, warm bass, brushed drums. Feel: sunlit, friendly, steady groove. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796479445-CjcbaZLTyv4LIF3rHev3",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:05:23.465125+00:00",
+      "qc": {
+        "length_s": 177.0,
+        "peak_db": 0.265241,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -120.0,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -11.98
+    },
+    {
+      "id": "fb-03",
+      "file": "fb-03.mp3",
+      "mood": "warm_acoustic_pop",
+      "icps": [
+        "first_time_buyer"
+      ],
+      "bpm": 110,
+      "energy": 4,
+      "instruments": [
+        "ukulele",
+        "glockenspiel",
+        "handclaps",
+        "soft beat"
+      ],
+      "feel": "bright and cheerful",
+      "length_s": 170.8,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental energetic warm light acoustic pop, hopeful, mid-tempo track at about 110 BPM. Lead instruments: ukulele, glockenspiel, handclaps, soft beat. Feel: bright and cheerful. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796479541-zXC5e1HJ9dMLD3iqGjzD",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:06:28.495864+00:00",
+      "qc": {
+        "length_s": 170.8,
+        "peak_db": 0.431997,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -60.5,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.1
+    },
+    {
+      "id": "fb-04",
+      "file": "fb-04.mp3",
+      "mood": "warm_acoustic_pop",
+      "icps": [
+        "first_time_buyer"
+      ],
+      "bpm": 90,
+      "energy": 2,
+      "instruments": [
+        "fingerpicked acoustic guitar",
+        "felt piano"
+      ],
+      "feel": "calm, warm, reassuring",
+      "length_s": 179.4,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental gentle warm light acoustic pop, hopeful, mid-tempo track at about 90 BPM. Lead instruments: fingerpicked acoustic guitar, felt piano. Feel: calm, warm, reassuring. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796479604-recVKNtMgxHbyaSBhqMh",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:08:05.372716+00:00",
+      "qc": {
+        "length_s": 179.3,
+        "peak_db": 0.60425,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -58.0,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.31
+    },
+    {
+      "id": "fb-05",
+      "file": "fb-05.mp3",
+      "mood": "warm_acoustic_pop",
+      "icps": [
+        "first_time_buyer"
+      ],
+      "bpm": 100,
+      "energy": 3,
+      "instruments": [
+        "electric piano",
+        "acoustic guitar",
+        "light percussion"
+      ],
+      "feel": "easygoing, modern indie-pop",
+      "length_s": 177.0,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate warm light acoustic pop, hopeful, mid-tempo track at about 100 BPM. Lead instruments: electric piano, acoustic guitar, light percussion. Feel: easygoing, modern indie-pop. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796479702-EhMvdAn1941pKmaTVjkY",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:09:47.225043+00:00",
+      "qc": {
+        "length_s": 177.0,
+        "peak_db": 0.795605,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -49.7,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.4
+    },
+    {
+      "id": "fb-06",
+      "file": "fb-06.mp3",
+      "mood": "warm_acoustic_pop",
+      "icps": [
+        "first_time_buyer"
+      ],
+      "bpm": 116,
+      "energy": 4,
+      "instruments": [
+        "strummed acoustic guitar",
+        "piano",
+        "tambourine",
+        "kick"
+      ],
+      "feel": "uplifting, forward motion",
+      "length_s": 180.7,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental energetic warm light acoustic pop, hopeful, mid-tempo track at about 116 BPM. Lead instruments: strummed acoustic guitar, piano, tambourine, kick. Feel: uplifting, forward motion. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover. Give it a slightly different melody and arrangement.",
+      "generation_id": "gen-1796479884-shnnRqcAO0m4GdXTWbjc",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:12:42.664324+00:00",
+      "qc": {
+        "length_s": 180.7,
+        "peak_db": 0.329406,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -120.0,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -11.99
+    },
+    {
+      "id": "fb-07",
+      "file": "fb-07.mp3",
+      "mood": "warm_acoustic_pop",
+      "icps": [
+        "first_time_buyer"
+      ],
+      "bpm": 94,
+      "energy": 2,
+      "instruments": [
+        "piano",
+        "soft strings",
+        "subtle shaker"
+      ],
+      "feel": "tender, hopeful new beginning",
+      "length_s": 173.5,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental gentle warm light acoustic pop, hopeful, mid-tempo track at about 94 BPM. Lead instruments: piano, soft strings, subtle shaker. Feel: tender, hopeful new beginning. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796479979-Tz0D64R48EECUMM8mJit",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:13:56.857149+00:00",
+      "qc": {
+        "length_s": 173.5,
+        "peak_db": 0.386163,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -50.1,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.11
+    },
+    {
+      "id": "fb-08",
+      "file": "fb-08.mp3",
+      "mood": "warm_acoustic_pop",
+      "icps": [
+        "first_time_buyer"
+      ],
+      "bpm": 108,
+      "energy": 3,
+      "instruments": [
+        "acoustic guitar",
+        "marimba",
+        "soft synth pad",
+        "light beat"
+      ],
+      "feel": "light, playful, warm",
+      "length_s": 169.3,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate warm light acoustic pop, hopeful, mid-tempo track at about 108 BPM. Lead instruments: acoustic guitar, marimba, soft synth pad, light beat. Feel: light, playful, warm. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796480053-KGh1xrBwe47CgHvVWMAK",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:15:29.331463+00:00",
+      "qc": {
+        "length_s": 169.3,
+        "peak_db": 0.72723,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -59.6,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.2
+    },
+    {
+      "id": "fi-01",
+      "file": "fi-01.mp3",
+      "mood": "modern_confident",
+      "icps": [
+        "first_time_investor"
+      ],
+      "bpm": 110,
+      "energy": 3,
+      "instruments": [
+        "clean synth plucks",
+        "soft electronic drums",
+        "bass"
+      ],
+      "feel": "confident, clear-headed",
+      "length_s": 171.3,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate modern confident light electronic track at about 110 BPM. Lead instruments: clean synth plucks, soft electronic drums, bass. Feel: confident, clear-headed. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796478006-rswwQpVkcbmCzG8Kpm6J",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T13:41:06.215770+00:00",
+      "qc": {
+        "length_s": 171.2,
+        "peak_db": 0.59227,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -57.9,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.41
+    },
+    {
+      "id": "fi-02",
+      "file": "fi-02.mp3",
+      "mood": "modern_confident",
+      "icps": [
+        "first_time_investor"
+      ],
+      "bpm": 118,
+      "energy": 4,
+      "instruments": [
+        "arpeggiated synths",
+        "punchy beat",
+        "warm pads"
+      ],
+      "feel": "forward-looking, optimistic",
+      "length_s": 175.1,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental energetic modern confident light electronic track at about 118 BPM. Lead instruments: arpeggiated synths, punchy beat, warm pads. Feel: forward-looking, optimistic. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover. Use a fresh chord progression and a softer, more spacious arrangement.",
+      "generation_id": "gen-1796481924-VpuJtHQlFQZ6vROzMIhX",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:46:16.634024+00:00",
+      "qc": {
+        "length_s": 175.0,
+        "peak_db": 0.339595,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -56.3,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.14
+    },
+    {
+      "id": "fi-03",
+      "file": "fi-03.mp3",
+      "mood": "modern_confident",
+      "icps": [
+        "first_time_investor"
+      ],
+      "bpm": 104,
+      "energy": 3,
+      "instruments": [
+        "electric piano",
+        "light electronic beat",
+        "synth bass"
+      ],
+      "feel": "smart and steady",
+      "length_s": 175.9,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate modern confident light electronic track at about 104 BPM. Lead instruments: electric piano, light electronic beat, synth bass. Feel: smart and steady. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover. Give it a slightly different melody and arrangement.",
+      "generation_id": "gen-1796482038-uUpYQ6Lv0vRAHpnS5JAK",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:48:17.286886+00:00",
+      "qc": {
+        "length_s": 175.9,
+        "peak_db": 0.464975,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -106.3,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.39
+    },
+    {
+      "id": "fi-04",
+      "file": "fi-04.mp3",
+      "mood": "modern_confident",
+      "icps": [
+        "first_time_investor"
+      ],
+      "bpm": 122,
+      "energy": 4,
+      "instruments": [
+        "future-pop synths",
+        "claps",
+        "bright lead"
+      ],
+      "feel": "energetic and modern",
+      "length_s": 175.6,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental energetic modern confident light electronic track at about 122 BPM. Lead instruments: future-pop synths, claps, bright lead. Feel: energetic and modern. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796482117-mtUvC6PSIBApbpYuktAi",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:49:35.804429+00:00",
+      "qc": {
+        "length_s": 175.5,
+        "peak_db": 0.734198,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -67.7,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.49
+    },
+    {
+      "id": "fi-05",
+      "file": "fi-05.mp3",
+      "mood": "modern_confident",
+      "icps": [
+        "first_time_investor"
+      ],
+      "bpm": 98,
+      "energy": 2,
+      "instruments": [
+        "soft synth pads",
+        "minimal beat",
+        "piano"
+      ],
+      "feel": "calm confidence",
+      "length_s": 172.5,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental gentle modern confident light electronic track at about 98 BPM. Lead instruments: soft synth pads, minimal beat, piano. Feel: calm confidence. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796482201-Lge0dVDYle5MSGzwFZA3",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:50:51.552309+00:00",
+      "qc": {
+        "length_s": 172.4,
+        "peak_db": 0.542385,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -51.0,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.51
+    },
+    {
+      "id": "fi-08",
+      "file": "fi-08.mp3",
+      "mood": "modern_confident",
+      "icps": [
+        "first_time_investor"
+      ],
+      "bpm": 108,
+      "energy": 3,
+      "instruments": [
+        "marimba-like synth",
+        "electronic beat",
+        "pads"
+      ],
+      "feel": "friendly tech optimism",
+      "length_s": 167.9,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate modern confident light electronic track at about 108 BPM. Lead instruments: marimba-like synth, electronic beat, pads. Feel: friendly tech optimism. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover. Give it a slightly different melody and arrangement.",
+      "generation_id": "gen-1796482665-QH8f2H2nRXGlvsjcgNx9",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:58:32.613656+00:00",
+      "qc": {
+        "length_s": 167.8,
+        "peak_db": 0.528251,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -56.4,
+        "vocal_check": "none: (confidence 0.95)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.26
+    },
+    {
+      "id": "fu-01",
+      "file": "fu-01.mp3",
+      "mood": "feelgood_uplifting",
+      "icps": [
+        "family_upgrade"
+      ],
+      "bpm": 118,
+      "energy": 4,
+      "instruments": [
+        "acoustic guitar",
+        "handclaps",
+        "stomps",
+        "piano"
+      ],
+      "feel": "joyful, sing-along energy without vocals",
+      "length_s": 181.8,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental energetic bright feel-good uplifting acoustic pop track at about 118 BPM. Lead instruments: acoustic guitar, handclaps, stomps, piano. Feel: joyful, sing-along energy without vocals. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796477845-Odx2cd5RBXmxV6CNwCtC",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T13:38:40.496675+00:00",
+      "qc": {
+        "length_s": 181.8,
+        "peak_db": 0.698584,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -120.0,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.31
+    },
+    {
+      "id": "fu-02",
+      "file": "fu-02.mp3",
+      "mood": "feelgood_uplifting",
+      "icps": [
+        "family_upgrade"
+      ],
+      "bpm": 124,
+      "energy": 5,
+      "instruments": [
+        "ukulele",
+        "claps",
+        "bright synth",
+        "punchy drums"
+      ],
+      "feel": "celebratory, big smiles",
+      "length_s": 174.4,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental high-energy bright feel-good uplifting acoustic pop track at about 124 BPM. Lead instruments: ukulele, claps, bright synth, punchy drums. Feel: celebratory, big smiles. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796480144-yqetYScHtXiA3YkM503s",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:17:08.011257+00:00",
+      "qc": {
+        "length_s": 174.3,
+        "peak_db": 0.404273,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -78.0,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.26
+    },
+    {
+      "id": "fu-03",
+      "file": "fu-03.mp3",
+      "mood": "feelgood_uplifting",
+      "icps": [
+        "family_upgrade"
+      ],
+      "bpm": 112,
+      "energy": 4,
+      "instruments": [
+        "piano",
+        "acoustic guitar",
+        "tambourine",
+        "bass"
+      ],
+      "feel": "warm family togetherness",
+      "length_s": 173.1,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental energetic bright feel-good uplifting acoustic pop track at about 112 BPM. Lead instruments: piano, acoustic guitar, tambourine, bass. Feel: warm family togetherness. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796480243-2FFqtQQYfb2KrMBC8BqQ",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:18:15.463606+00:00",
+      "qc": {
+        "length_s": 173.0,
+        "peak_db": 0.606603,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -57.2,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.05
+    },
+    {
+      "id": "fu-04",
+      "file": "fu-04.mp3",
+      "mood": "feelgood_uplifting",
+      "icps": [
+        "family_upgrade"
+      ],
+      "bpm": 106,
+      "energy": 3,
+      "instruments": [
+        "mandolin",
+        "acoustic guitar",
+        "light kick"
+      ],
+      "feel": "sunny weekend, relaxed joy",
+      "length_s": 155.5,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate bright feel-good uplifting acoustic pop track at about 106 BPM. Lead instruments: mandolin, acoustic guitar, light kick. Feel: sunny weekend, relaxed joy. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796480316-L6u3Ln3bsdsMPNOhAEZV",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:19:29.214477+00:00",
+      "qc": {
+        "length_s": 155.5,
+        "peak_db": 0.706977,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -95.6,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.07
+    },
+    {
+      "id": "fu-05",
+      "file": "fu-05.mp3",
+      "mood": "feelgood_uplifting",
+      "icps": [
+        "family_upgrade"
+      ],
+      "bpm": 120,
+      "energy": 4,
+      "instruments": [
+        "electric guitar clean",
+        "claps",
+        "glockenspiel",
+        "drums"
+      ],
+      "feel": "upbeat, carefree",
+      "length_s": 182.2,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental energetic bright feel-good uplifting acoustic pop track at about 120 BPM. Lead instruments: electric guitar clean, claps, glockenspiel, drums. Feel: upbeat, carefree. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover. Give it a slightly different melody and arrangement.",
+      "generation_id": "gen-1796480455-k5CpFwDoh1YX96IFckS3",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:21:54.761422+00:00",
+      "qc": {
+        "length_s": 182.2,
+        "peak_db": 0.732086,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -120.0,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -11.51
+    },
+    {
+      "id": "fu-06",
+      "file": "fu-06.mp3",
+      "mood": "feelgood_uplifting",
+      "icps": [
+        "family_upgrade"
+      ],
+      "bpm": 100,
+      "energy": 3,
+      "instruments": [
+        "piano",
+        "whistle-like synth lead",
+        "soft beat"
+      ],
+      "feel": "gentle and heartwarming",
+      "length_s": 178.8,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate bright feel-good uplifting acoustic pop track at about 100 BPM. Lead instruments: piano, whistle-like synth lead, soft beat. Feel: gentle and heartwarming. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796480531-ME2ntERG3LvJidVF2H4s",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:23:04.073559+00:00",
+      "qc": {
+        "length_s": 178.7,
+        "peak_db": 0.847001,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -52.6,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -11.76
+    },
+    {
+      "id": "fu-07",
+      "file": "fu-07.mp3",
+      "mood": "feelgood_uplifting",
+      "icps": [
+        "family_upgrade"
+      ],
+      "bpm": 126,
+      "energy": 5,
+      "instruments": [
+        "strummed guitars",
+        "toms",
+        "claps",
+        "bright strings"
+      ],
+      "feel": "anthemic and bright",
+      "length_s": 178.2,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental high-energy bright feel-good uplifting acoustic pop track at about 126 BPM. Lead instruments: strummed guitars, toms, claps, bright strings. Feel: anthemic and bright. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796480600-vOm3E1i4S4SLxfJEpQpY",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:24:18.029358+00:00",
+      "qc": {
+        "length_s": 178.2,
+        "peak_db": 0.598029,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -120.0,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.19
+    },
+    {
+      "id": "fu-08",
+      "file": "fu-08.mp3",
+      "mood": "feelgood_uplifting",
+      "icps": [
+        "family_upgrade"
+      ],
+      "bpm": 110,
+      "energy": 3,
+      "instruments": [
+        "kalimba",
+        "acoustic guitar",
+        "shaker",
+        "warm bass"
+      ],
+      "feel": "playful, light and happy",
+      "length_s": 171.3,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate bright feel-good uplifting acoustic pop track at about 110 BPM. Lead instruments: kalimba, acoustic guitar, shaker, warm bass. Feel: playful, light and happy. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796480681-4nYnXDoQZpYDWp77g8sQ",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:25:38.148216+00:00",
+      "qc": {
+        "length_s": 171.3,
+        "peak_db": 1.010812,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -64.8,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -11.7
+    },
+    {
+      "id": "lu-01",
+      "file": "lu-01.mp3",
+      "mood": "elegant_cinematic",
+      "icps": [
+        "lifestyle_upgrade"
+      ],
+      "bpm": 84,
+      "energy": 2,
+      "instruments": [
+        "grand piano",
+        "string ensemble"
+      ],
+      "feel": "refined, cinematic, spacious",
+      "length_s": 165.7,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental gentle elegant cinematic or deep-house lounge, polished track at about 84 BPM. Lead instruments: grand piano, string ensemble. Feel: refined, cinematic, spacious. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796477940-429Q71GOVzHi4kumdh8E",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T13:39:44.393641+00:00",
+      "qc": {
+        "length_s": 165.6,
+        "peak_db": 0.256132,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -51.8,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.43
+    },
+    {
+      "id": "lu-02",
+      "file": "lu-02.mp3",
+      "mood": "elegant_cinematic",
+      "icps": [
+        "lifestyle_upgrade"
+      ],
+      "bpm": 122,
+      "energy": 3,
+      "instruments": [
+        "deep house groove",
+        "rhodes",
+        "soft strings"
+      ],
+      "feel": "sophisticated rooftop lounge",
+      "length_s": 170.9,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate elegant cinematic or deep-house lounge, polished track at about 122 BPM. Lead instruments: deep house groove, rhodes, soft strings. Feel: sophisticated rooftop lounge. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796481097-6n7fAEG3guYTBD4E7tXR",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:32:35.423707+00:00",
+      "qc": {
+        "length_s": 170.8,
+        "peak_db": 0.462273,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -55.2,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -11.92
+    },
+    {
+      "id": "lu-03",
+      "file": "lu-03.mp3",
+      "mood": "elegant_cinematic",
+      "icps": [
+        "lifestyle_upgrade"
+      ],
+      "bpm": 76,
+      "energy": 2,
+      "instruments": [
+        "piano",
+        "cello",
+        "warm pads"
+      ],
+      "feel": "luxurious calm, slow reveal",
+      "length_s": 176.0,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental gentle elegant cinematic or deep-house lounge, polished track at about 76 BPM. Lead instruments: piano, cello, warm pads. Feel: luxurious calm, slow reveal. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796480932-0bGD0etNIip44PLvltQ3",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:29:45.309022+00:00",
+      "qc": {
+        "length_s": 175.9,
+        "peak_db": 0.33543,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -52.9,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.51
+    },
+    {
+      "id": "lu-05",
+      "file": "lu-05.mp3",
+      "mood": "elegant_cinematic",
+      "icps": [
+        "lifestyle_upgrade"
+      ],
+      "bpm": 90,
+      "energy": 3,
+      "instruments": [
+        "strings ostinato",
+        "piano",
+        "light cinematic percussion"
+      ],
+      "feel": "elegant momentum",
+      "length_s": 179.6,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate elegant cinematic or deep-house lounge, polished track at about 90 BPM. Lead instruments: strings ostinato, piano, light cinematic percussion. Feel: elegant momentum. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover. Give it a slightly different melody and arrangement.",
+      "generation_id": "gen-1796481408-W5fvdmaO7eVIOgIvIXzM",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:38:01.592468+00:00",
+      "qc": {
+        "length_s": 179.6,
+        "peak_db": 0.704994,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -75.0,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.37
+    },
+    {
+      "id": "lu-06",
+      "file": "lu-06.mp3",
+      "mood": "elegant_cinematic",
+      "icps": [
+        "lifestyle_upgrade"
+      ],
+      "bpm": 124,
+      "energy": 3,
+      "instruments": [
+        "lounge house",
+        "muted guitar",
+        "strings"
+      ],
+      "feel": "polished, glamorous",
+      "length_s": 174.2,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate elegant cinematic or deep-house lounge, polished track at about 124 BPM. Lead instruments: lounge house, muted guitar, strings. Feel: polished, glamorous. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover. Use a fresh chord progression and a softer, more spacious arrangement.",
+      "generation_id": "gen-1796481602-SEfWn2oU0sYXHNWGbJro",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:41:07.235368+00:00",
+      "qc": {
+        "length_s": 174.2,
+        "peak_db": 0.54317,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -68.9,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.67
+    },
+    {
+      "id": "lu-07",
+      "file": "lu-07.mp3",
+      "mood": "elegant_cinematic",
+      "icps": [
+        "lifestyle_upgrade"
+      ],
+      "bpm": 70,
+      "energy": 2,
+      "instruments": [
+        "solo piano",
+        "subtle orchestral swells"
+      ],
+      "feel": "intimate luxury, graceful",
+      "length_s": 175.9,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental gentle elegant cinematic or deep-house lounge, polished track at about 70 BPM. Lead instruments: solo piano, subtle orchestral swells. Feel: intimate luxury, graceful. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796481682-YumknuSHUSKo33cYiUT3",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:42:18.426556+00:00",
+      "qc": {
+        "length_s": 175.8,
+        "peak_db": 0.278442,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -47.4,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.41
+    },
+    {
+      "id": "lu-08",
+      "file": "lu-08.mp3",
+      "mood": "elegant_cinematic",
+      "icps": [
+        "lifestyle_upgrade"
+      ],
+      "bpm": 100,
+      "energy": 4,
+      "instruments": [
+        "hybrid orchestral",
+        "piano",
+        "pulsing synth"
+      ],
+      "feel": "grand, aspirational",
+      "length_s": 166.9,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental energetic elegant cinematic or deep-house lounge, polished track at about 100 BPM. Lead instruments: hybrid orchestral, piano, pulsing synth. Feel: grand, aspirational. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796481754-ISuPX90jFCATmV4tgzXS",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T14:43:32.592469+00:00",
+      "qc": {
+        "length_s": 166.9,
+        "peak_db": 0.347183,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -52.7,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.62
+    },
+    {
+      "id": "nh-01",
+      "file": "nh-01.mp3",
+      "mood": "homecoming_piano",
+      "icps": [
+        "nri_home_buyer"
+      ],
+      "bpm": 78,
+      "energy": 2,
+      "instruments": [
+        "piano",
+        "bansuri flute"
+      ],
+      "feel": "warm homecoming, gentle emotion",
+      "length_s": 173.3,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental gentle emotional warm piano with flute or santoor, homecoming track at about 78 BPM. Lead instruments: piano, bansuri flute. Feel: warm homecoming, gentle emotion. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796478327-lHWzcFIqpswoc62Nbd9H",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T13:46:14.658299+00:00",
+      "qc": {
+        "length_s": 173.2,
+        "peak_db": -0.055305,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -45.4,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -10.97
+    },
+    {
+      "id": "nh-02",
+      "file": "nh-02.mp3",
+      "mood": "homecoming_piano",
+      "icps": [
+        "nri_home_buyer"
+      ],
+      "bpm": 84,
+      "energy": 2,
+      "instruments": [
+        "piano",
+        "santoor",
+        "soft strings"
+      ],
+      "feel": "nostalgic, comforting",
+      "length_s": 178.2,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental gentle emotional warm piano with flute or santoor, homecoming track at about 84 BPM. Lead instruments: piano, santoor, soft strings. Feel: nostalgic, comforting. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796484567-hJbFXtk69S7P6HbNmvYh",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:30:26.439337+00:00",
+      "qc": {
+        "length_s": 178.1,
+        "peak_db": 0.155113,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -55.7,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -11.74
+    },
+    {
+      "id": "nh-03",
+      "file": "nh-03.mp3",
+      "mood": "homecoming_piano",
+      "icps": [
+        "nri_home_buyer"
+      ],
+      "bpm": 90,
+      "energy": 3,
+      "instruments": [
+        "piano",
+        "strings",
+        "light tabla"
+      ],
+      "feel": "emotional build, belonging",
+      "length_s": 174.0,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate emotional warm piano with flute or santoor, homecoming track at about 90 BPM. Lead instruments: piano, strings, light tabla. Feel: emotional build, belonging. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796484653-X1HhDQSuv5JzDcqyiFe2",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:32:17.463806+00:00",
+      "qc": {
+        "length_s": 173.9,
+        "peak_db": 0.253048,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -55.1,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -11.32
+    },
+    {
+      "id": "nh-04",
+      "file": "nh-04.mp3",
+      "mood": "homecoming_piano",
+      "icps": [
+        "nri_home_buyer"
+      ],
+      "bpm": 72,
+      "energy": 1,
+      "instruments": [
+        "solo piano",
+        "distant flute"
+      ],
+      "feel": "tender memories",
+      "length_s": 180.0,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental very gentle emotional warm piano with flute or santoor, homecoming track at about 72 BPM. Lead instruments: solo piano, distant flute. Feel: tender memories. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796484758-okI5QqBvlBPYu62kZnpE",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:33:37.747538+00:00",
+      "qc": {
+        "length_s": 180.0,
+        "peak_db": 0.014664,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -80.3,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -11.27
+    },
+    {
+      "id": "nh-05",
+      "file": "nh-05.mp3",
+      "mood": "homecoming_piano",
+      "icps": [
+        "nri_home_buyer"
+      ],
+      "bpm": 96,
+      "energy": 3,
+      "instruments": [
+        "piano",
+        "acoustic guitar",
+        "flute"
+      ],
+      "feel": "hopeful return",
+      "length_s": 180.0,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate emotional warm piano with flute or santoor, homecoming track at about 96 BPM. Lead instruments: piano, acoustic guitar, flute. Feel: hopeful return. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796484839-7dOOKn2CMixlhbZkVmSZ",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:34:53.435051+00:00",
+      "qc": {
+        "length_s": 179.9,
+        "peak_db": 0.183015,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -78.8,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -11.72
+    },
+    {
+      "id": "nh-06",
+      "file": "nh-06.mp3",
+      "mood": "homecoming_piano",
+      "icps": [
+        "nri_home_buyer"
+      ],
+      "bpm": 80,
+      "energy": 2,
+      "instruments": [
+        "piano",
+        "cello",
+        "santoor"
+      ],
+      "feel": "heartfelt and warm",
+      "length_s": 176.3,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental gentle emotional warm piano with flute or santoor, homecoming track at about 80 BPM. Lead instruments: piano, cello, santoor. Feel: heartfelt and warm. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796484908-cG7JDU4LuI2tfhQijnwr",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:36:13.853726+00:00",
+      "qc": {
+        "length_s": 176.2,
+        "peak_db": 0.005265,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -82.3,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -11.71
+    },
+    {
+      "id": "nh-07",
+      "file": "nh-07.mp3",
+      "mood": "homecoming_piano",
+      "icps": [
+        "nri_home_buyer"
+      ],
+      "bpm": 100,
+      "energy": 3,
+      "instruments": [
+        "piano",
+        "strings",
+        "soft percussion",
+        "flute"
+      ],
+      "feel": "joyful reunion",
+      "length_s": 180.3,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate emotional warm piano with flute or santoor, homecoming track at about 100 BPM. Lead instruments: piano, strings, soft percussion, flute. Feel: joyful reunion. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796484989-4Lr5STCQcHA7ykfOpwZP",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:37:25.599418+00:00",
+      "qc": {
+        "length_s": 180.2,
+        "peak_db": 0.239946,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -88.4,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -11.22
+    },
+    {
+      "id": "nh-08",
+      "file": "nh-08.mp3",
+      "mood": "homecoming_piano",
+      "icps": [
+        "nri_home_buyer"
+      ],
+      "bpm": 86,
+      "energy": 2,
+      "instruments": [
+        "felt piano",
+        "warm pads",
+        "bansuri"
+      ],
+      "feel": "calm, safe, home",
+      "length_s": 175.7,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental gentle emotional warm piano with flute or santoor, homecoming track at about 86 BPM. Lead instruments: felt piano, warm pads, bansuri. Feel: calm, safe, home. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796485068-4y0Q0utxPaAYAgRAvRya",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:38:43.743675+00:00",
+      "qc": {
+        "length_s": 175.6,
+        "peak_db": -0.085252,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -54.3,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -11.56
+    },
+    {
+      "id": "ni-01",
+      "file": "ni-01.mp3",
+      "mood": "global_indian",
+      "icps": [
+        "nri_investment"
+      ],
+      "bpm": 104,
+      "energy": 3,
+      "instruments": [
+        "sitar motif",
+        "modern beat",
+        "warm pads"
+      ],
+      "feel": "global, confident, rooted",
+      "length_s": 175.0,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate modern global with a subtle Indian touch track at about 104 BPM. Lead instruments: sitar motif, modern beat, warm pads. Feel: global, confident, rooted. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover. Give it a slightly different melody and arrangement.",
+      "generation_id": "gen-1796478247-U9ZeuAuFvPbfoY6XfiXD",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T13:45:07.234847+00:00",
+      "qc": {
+        "length_s": 174.9,
+        "peak_db": 0.4897,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -54.7,
+        "vocal_check": "none: (confidence 0.95)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.01
+    },
+    {
+      "id": "ni-02",
+      "file": "ni-02.mp3",
+      "mood": "global_indian",
+      "icps": [
+        "nri_investment"
+      ],
+      "bpm": 110,
+      "energy": 3,
+      "instruments": [
+        "tabla groove",
+        "electronic bass",
+        "piano"
+      ],
+      "feel": "worldly and modern",
+      "length_s": 178.0,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate modern global with a subtle Indian touch track at about 110 BPM. Lead instruments: tabla groove, electronic bass, piano. Feel: worldly and modern. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796483871-HMwzz2uQBw3e8HHkj7QG",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:19:01.701716+00:00",
+      "qc": {
+        "length_s": 178.0,
+        "peak_db": 0.349915,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -67.3,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.36
+    },
+    {
+      "id": "ni-03",
+      "file": "ni-03.mp3",
+      "mood": "global_indian",
+      "icps": [
+        "nri_investment"
+      ],
+      "bpm": 96,
+      "energy": 2,
+      "instruments": [
+        "bansuri flute",
+        "soft strings",
+        "light percussion"
+      ],
+      "feel": "elegant, connected to home",
+      "length_s": 177.5,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental gentle modern global with a subtle Indian touch track at about 96 BPM. Lead instruments: bansuri flute, soft strings, light percussion. Feel: elegant, connected to home. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796483964-idrzeRlw5DX5qlu0W5hH",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:20:18.191322+00:00",
+      "qc": {
+        "length_s": 177.5,
+        "peak_db": -0.01177,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -66.1,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -11.53
+    },
+    {
+      "id": "ni-05",
+      "file": "ni-05.mp3",
+      "mood": "global_indian",
+      "icps": [
+        "nri_investment"
+      ],
+      "bpm": 100,
+      "energy": 3,
+      "instruments": [
+        "santoor",
+        "modern beat",
+        "bass"
+      ],
+      "feel": "polished, cross-cultural",
+      "length_s": 177.9,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate modern global with a subtle Indian touch track at about 100 BPM. Lead instruments: santoor, modern beat, bass. Feel: polished, cross-cultural. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796484244-CipFdDsZQxbf8lbgRX1z",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:24:57.437405+00:00",
+      "qc": {
+        "length_s": 177.8,
+        "peak_db": 0.484251,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -61.0,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -11.85
+    },
+    {
+      "id": "ni-06",
+      "file": "ni-06.mp3",
+      "mood": "global_indian",
+      "icps": [
+        "nri_investment"
+      ],
+      "bpm": 114,
+      "energy": 4,
+      "instruments": [
+        "tabla",
+        "deep house groove",
+        "sitar accents"
+      ],
+      "feel": "upscale global lounge",
+      "length_s": 177.7,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental energetic modern global with a subtle Indian touch track at about 114 BPM. Lead instruments: tabla, deep house groove, sitar accents. Feel: upscale global lounge. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796484314-JzWRKaDLWWQ6ELHYrWY1",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:26:35.689975+00:00",
+      "qc": {
+        "length_s": 177.6,
+        "peak_db": 0.422931,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -57.5,
+        "vocal_check": "none: (confidence 0.95)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -11.57
+    },
+    {
+      "id": "ni-07",
+      "file": "ni-07.mp3",
+      "mood": "global_indian",
+      "icps": [
+        "nri_investment"
+      ],
+      "bpm": 90,
+      "energy": 2,
+      "instruments": [
+        "sarangi-like strings",
+        "piano",
+        "ambient pads"
+      ],
+      "feel": "reflective and premium",
+      "length_s": 180.3,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental gentle modern global with a subtle Indian touch track at about 90 BPM. Lead instruments: sarangi-like strings, piano, ambient pads. Feel: reflective and premium. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796484412-sDvPiOGR1xVKat5n4mg8",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:28:02.478136+00:00",
+      "qc": {
+        "length_s": 180.3,
+        "peak_db": 0.331251,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -86.1,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -11.61
+    },
+    {
+      "id": "ni-08",
+      "file": "ni-08.mp3",
+      "mood": "global_indian",
+      "icps": [
+        "nri_investment"
+      ],
+      "bpm": 108,
+      "energy": 3,
+      "instruments": [
+        "harmonium texture",
+        "electronic drums",
+        "guitar"
+      ],
+      "feel": "modern with heritage",
+      "length_s": 173.1,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate modern global with a subtle Indian touch track at about 108 BPM. Lead instruments: harmonium texture, electronic drums, guitar. Feel: modern with heritage. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796484498-NQb41CEuYH8qKMmZS99c",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:29:05.566379+00:00",
+      "qc": {
+        "length_s": 173.0,
+        "peak_db": 0.55715,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -57.1,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.16
+    },
+    {
+      "id": "sh-01",
+      "file": "sh-01.mp3",
+      "mood": "chill_tropical",
+      "icps": [
+        "second_home"
+      ],
+      "bpm": 100,
+      "energy": 2,
+      "instruments": [
+        "steel drums",
+        "acoustic guitar",
+        "soft beat"
+      ],
+      "feel": "breezy island afternoon",
+      "length_s": 178.1,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental gentle chill breezy tropical or lo-fi acoustic track at about 100 BPM. Lead instruments: steel drums, acoustic guitar, soft beat. Feel: breezy island afternoon. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796478396-mJ6SI7CpyfXEwjEpqId7",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T13:47:30.892556+00:00",
+      "qc": {
+        "length_s": 178.1,
+        "peak_db": 0.512826,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -60.5,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.1
+    },
+    {
+      "id": "sh-02",
+      "file": "sh-02.mp3",
+      "mood": "chill_tropical",
+      "icps": [
+        "second_home"
+      ],
+      "bpm": 90,
+      "energy": 2,
+      "instruments": [
+        "lo-fi beat",
+        "mellow guitar",
+        "vinyl warmth"
+      ],
+      "feel": "lazy weekend, relaxed",
+      "length_s": 171.5,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental gentle chill breezy tropical or lo-fi acoustic track at about 90 BPM. Lead instruments: lo-fi beat, mellow guitar, vinyl warmth. Feel: lazy weekend, relaxed. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796485143-HS83VkWgzzALbVHuJ7ey",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:39:53.942732+00:00",
+      "qc": {
+        "length_s": 171.4,
+        "peak_db": 0.903122,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -58.9,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.35
+    },
+    {
+      "id": "sh-03",
+      "file": "sh-03.mp3",
+      "mood": "chill_tropical",
+      "icps": [
+        "second_home"
+      ],
+      "bpm": 106,
+      "energy": 3,
+      "instruments": [
+        "tropical house beat",
+        "marimba",
+        "plucked synths"
+      ],
+      "feel": "sunny getaway",
+      "length_s": 177.4,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate chill breezy tropical or lo-fi acoustic track at about 106 BPM. Lead instruments: tropical house beat, marimba, plucked synths. Feel: sunny getaway. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover. Give it a slightly different melody and arrangement.",
+      "generation_id": "gen-1796485271-LtsAoqjA3TghrdhQJP5K",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:42:06.883041+00:00",
+      "qc": {
+        "length_s": 177.3,
+        "peak_db": 0.491088,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -72.3,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.53
+    },
+    {
+      "id": "sh-04",
+      "file": "sh-04.mp3",
+      "mood": "chill_tropical",
+      "icps": [
+        "second_home"
+      ],
+      "bpm": 84,
+      "energy": 1,
+      "instruments": [
+        "nylon guitar",
+        "soft percussion",
+        "ocean-like pads"
+      ],
+      "feel": "calm escape",
+      "length_s": 177.3,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental very gentle chill breezy tropical or lo-fi acoustic track at about 84 BPM. Lead instruments: nylon guitar, soft percussion, ocean-like pads. Feel: calm escape. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796485344-Gl1htzhMBoLA8mzo4UPX",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:43:18.584610+00:00",
+      "qc": {
+        "length_s": 177.3,
+        "peak_db": 0.269705,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -67.7,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.67
+    },
+    {
+      "id": "sh-05",
+      "file": "sh-05.mp3",
+      "mood": "chill_tropical",
+      "icps": [
+        "second_home"
+      ],
+      "bpm": 110,
+      "energy": 3,
+      "instruments": [
+        "ukulele",
+        "light tropical beat",
+        "bass"
+      ],
+      "feel": "carefree holiday",
+      "length_s": 178.3,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate chill breezy tropical or lo-fi acoustic track at about 110 BPM. Lead instruments: ukulele, light tropical beat, bass. Feel: carefree holiday. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796485414-rFfGcdCbeHuCQweCbZ90",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:44:23.857780+00:00",
+      "qc": {
+        "length_s": 178.3,
+        "peak_db": 0.284137,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -86.5,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.67
+    },
+    {
+      "id": "sh-06",
+      "file": "sh-06.mp3",
+      "mood": "chill_tropical",
+      "icps": [
+        "second_home"
+      ],
+      "bpm": 96,
+      "energy": 2,
+      "instruments": [
+        "lo-fi keys",
+        "brushed drums",
+        "warm bass"
+      ],
+      "feel": "cozy retreat",
+      "length_s": 177.5,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental gentle chill breezy tropical or lo-fi acoustic track at about 96 BPM. Lead instruments: lo-fi keys, brushed drums, warm bass. Feel: cozy retreat. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796485479-KX3ZTiE4f4QSns9HGTZc",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:45:24.460065+00:00",
+      "qc": {
+        "length_s": 177.5,
+        "peak_db": 0.416985,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -65.6,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.45
+    },
+    {
+      "id": "sh-07",
+      "file": "sh-07.mp3",
+      "mood": "chill_tropical",
+      "icps": [
+        "second_home"
+      ],
+      "bpm": 102,
+      "energy": 3,
+      "instruments": [
+        "kalimba",
+        "acoustic guitar",
+        "shaker"
+      ],
+      "feel": "fresh air, nature",
+      "length_s": 167.1,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate chill breezy tropical or lo-fi acoustic track at about 102 BPM. Lead instruments: kalimba, acoustic guitar, shaker. Feel: fresh air, nature. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796485541-v0WJPiSTmAPN7NQb4nqH",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:46:31.858076+00:00",
+      "qc": {
+        "length_s": 167.1,
+        "peak_db": 0.591067,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -64.3,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.1
+    },
+    {
+      "id": "sh-08",
+      "file": "sh-08.mp3",
+      "mood": "chill_tropical",
+      "icps": [
+        "second_home"
+      ],
+      "bpm": 88,
+      "energy": 2,
+      "instruments": [
+        "bossa-style guitar",
+        "soft drums",
+        "rhodes"
+      ],
+      "feel": "slow sunset by the water",
+      "length_s": 180.6,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental gentle chill breezy tropical or lo-fi acoustic track at about 88 BPM. Lead instruments: bossa-style guitar, soft drums, rhodes. Feel: slow sunset by the water. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796485615-h4UZFgMvCQsnpsbLxCQo",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:48:15.335847+00:00",
+      "qc": {
+        "length_s": 180.6,
+        "peak_db": 0.492158,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -120.0,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -11.79
+    },
+    {
+      "id": "si-01",
+      "file": "si-01.mp3",
+      "mood": "minimal_tech",
+      "icps": [
+        "seasoned_investor"
+      ],
+      "bpm": 120,
+      "energy": 3,
+      "instruments": [
+        "minimal techno pulse",
+        "deep bass",
+        "glassy synth"
+      ],
+      "feel": "precise, focused",
+      "length_s": 174.2,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental moderate sleek minimal pulsing tech beat track at about 120 BPM. Lead instruments: minimal techno pulse, deep bass, glassy synth. Feel: precise, focused. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover.",
+      "generation_id": "gen-1796478087-hnhij2R4sUSZmiZ3HuDk",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T13:42:44.215213+00:00",
+      "qc": {
+        "length_s": 174.2,
+        "peak_db": -0.016775,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -60.1,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -13.62
+    },
+    {
+      "id": "si-02",
+      "file": "si-02.mp3",
+      "mood": "minimal_tech",
+      "icps": [
+        "seasoned_investor"
+      ],
+      "bpm": 124,
+      "energy": 4,
+      "instruments": [
+        "pulsing synth bass",
+        "tight hi-hats",
+        "sparse stabs"
+      ],
+      "feel": "sharp, decisive",
+      "length_s": 171.6,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental energetic sleek minimal pulsing tech beat track at about 124 BPM. Lead instruments: pulsing synth bass, tight hi-hats, sparse stabs. Feel: sharp, decisive. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover. Use a fresh chord progression and a softer, more spacious arrangement.",
+      "generation_id": "gen-1796482817-QhhSk7CIEz7bETGSAB1X",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:01:35.392277+00:00",
+      "qc": {
+        "length_s": 171.5,
+        "peak_db": 0.477129,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -55.2,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.8
+    },
+    {
+      "id": "si-03",
+      "file": "si-03.mp3",
+      "mood": "minimal_tech",
+      "icps": [
+        "seasoned_investor"
+      ],
+      "bpm": 110,
+      "energy": 2,
+      "instruments": [
+        "subtle pulse",
+        "low drones",
+        "soft clicks"
+      ],
+      "feel": "calm, analytical",
+      "length_s": 165.4,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental gentle sleek minimal pulsing tech beat track at about 110 BPM. Lead instruments: subtle pulse, low drones, soft clicks. Feel: calm, analytical. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover. Give it a slightly different melody and arrangement.",
+      "generation_id": "gen-1796482946-Jdt2esztXx4GtOEXNUcr",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:03:41.576898+00:00",
+      "qc": {
+        "length_s": 165.4,
+        "peak_db": 0.196893,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.5,
+        "last_half_second_db": -46.4,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.53
+    },
+    {
+      "id": "si-04",
+      "file": "si-04.mp3",
+      "mood": "minimal_tech",
+      "icps": [
+        "seasoned_investor"
+      ],
+      "bpm": 128,
+      "energy": 4,
+      "instruments": [
+        "driving minimal beat",
+        "rolling bass",
+        "metallic percussion"
+      ],
+      "feel": "high-performance",
+      "length_s": 171.5,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental energetic sleek minimal pulsing tech beat track at about 128 BPM. Lead instruments: driving minimal beat, rolling bass, metallic percussion. Feel: high-performance. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover. Give it a slightly different melody and arrangement.",
+      "generation_id": "gen-1796483121-tiVaiVYsxOCI4Pe29sWD",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:06:38.578890+00:00",
+      "qc": {
+        "length_s": 171.4,
+        "peak_db": 0.203466,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -61.4,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -13.45
+    },
+    {
+      "id": "si-06",
+      "file": "si-06.mp3",
+      "mood": "minimal_tech",
+      "icps": [
+        "seasoned_investor"
+      ],
+      "bpm": 100,
+      "energy": 2,
+      "instruments": [
+        "slow pulse",
+        "piano notes",
+        "atmospheric pads"
+      ],
+      "feel": "measured and serious",
+      "length_s": 177.9,
+      "source": "lyria-3-pro-preview via OpenRouter",
+      "model": "google/lyria-3-pro-preview",
+      "prompt": "An instrumental gentle sleek minimal pulsing tech beat track at about 100 BPM. Lead instruments: slow pulse, piano notes, atmospheric pads. Feel: measured and serious. Purely instrumental: every melody is played by instruments, and there is no human voice anywhere in the track (no vocals). Clear intro, then development, and a natural ending with a final chord that rings out (no sudden stop). About 3 minutes long. Clean, modern, broadcast-ready mix suitable as background music under a voiceover. Give it a slightly different melody and arrangement.",
+      "generation_id": "gen-1796483471-aibaQzK9BNSg63z6ck2G",
+      "cost_usd": 0.08,
+      "generated_at": "2026-12-05T15:12:06.453509+00:00",
+      "qc": {
+        "length_s": 177.9,
+        "peak_db": 0.554404,
+        "flat_factor": 0.0,
+        "silences": 0,
+        "rms_db": -14.3,
+        "last_half_second_db": -88.7,
+        "vocal_check": "none: (confidence 1.00)"
+      },
+      "loudness_lufs": -16.0,
+      "input_lufs": -12.88
+    }
+  ]
+}

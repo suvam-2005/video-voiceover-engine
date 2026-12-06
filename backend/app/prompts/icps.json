@@ -1,0 +1,77 @@
+[
+  {
+    "id": "first_time_buyer",
+    "number": 1,
+    "name": "First-time buyer",
+    "focus": "Owning a first home, manageable budget, trusted developer, RERA",
+    "extra_fields": [],
+    "tone": "Warm, reassuring and friendly, like advice from someone you trust. Clear and unhurried."
+  },
+  {
+    "id": "family_upgrade",
+    "number": 2,
+    "name": "Family upgrade (1 BHK → 2 BHK → 3 BHK)",
+    "focus": "More space, kids' facilities, schools nearby, safety",
+    "extra_fields": [],
+    "tone": "Warm and caring, with a gentle family feel. Clear and unhurried."
+  },
+  {
+    "id": "lifestyle_upgrade",
+    "number": 3,
+    "name": "Lifestyle upgrade (₹2–5 Cr)",
+    "focus": "Design, privacy, quality finishes, premium address",
+    "extra_fields": [],
+    "tone": "Calm, refined and unhurried, with quiet confidence. Low and smooth."
+  },
+  {
+    "id": "first_time_investor",
+    "number": 4,
+    "name": "First-time investor",
+    "focus": "Clear pricing, location growth drivers, developer trust; no promised returns",
+    "extra_fields": [
+      "demand_data"
+    ],
+    "tone": "Clear, steady and reassuring. Measured pace, no hype."
+  },
+  {
+    "id": "seasoned_investor",
+    "number": 5,
+    "name": "Seasoned investor",
+    "focus": "Hard numbers: price per sq ft, payment plan, documented demand; short and factual",
+    "extra_fields": [
+      "demand_data"
+    ],
+    "tone": "Direct, crisp and factual. Brisk but clear, no hype."
+  },
+  {
+    "id": "nri_investment",
+    "number": 6,
+    "name": "NRIs (investment)",
+    "focus": "Buying from abroad with confidence, transparent process, developer credibility",
+    "extra_fields": [
+      "demand_data",
+      "nri_support"
+    ],
+    "tone": "Confident, clear and reassuring, with a professional tone. Unhurried."
+  },
+  {
+    "id": "nri_home_buyer",
+    "number": 7,
+    "name": "NRI home buyers",
+    "focus": "A home to come back to, family nearby, hassle-free remote purchase",
+    "extra_fields": [
+      "nri_support"
+    ],
+    "tone": "Warm and heartfelt, with a sense of coming home. Gentle and unhurried."
+  },
+  {
+    "id": "second_home",
+    "number": 8,
+    "name": "Second home",
+    "focus": "Getaway feel, nature, views, weekend living",
+    "extra_fields": [
+      "views"
+    ],
+    "tone": "Relaxed, light and airy, with a weekend feel. Easy and unhurried."
+  }
+]

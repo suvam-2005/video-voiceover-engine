@@ -1,0 +1,30 @@
+# Secrets
+.env
+
+# Uploaded videos and job output
+storage/
+
+# Node
+node_modules/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.python-version
+
+# Change 2: music library audio (library.json and README.md are committed)
+music_library/**/*.mp3
+music_library/**/*.wav
+music_library/_raw/
+music_library/_review/
+music_library/*.tmp
+music_library/_build_state.json
+
+# Local data and logs
+data/
+*.log
+logs/
